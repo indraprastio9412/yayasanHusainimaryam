@@ -1,0 +1,57 @@
+<section id="page-virtual" class="page-view hidden page-animate">
+      <div class="page-heading bg-slate-950 text-white py-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-amber-400 uppercase tracking-wider">
+              <i class="fa-solid fa-vr-cardboard"></i> Virtual Tour YAYASAN HUSAINI MARYAM
+            </span>
+            <h1 data-site-field="virtualTitle" class="text-2xl sm:text-3xl font-extrabold mt-0.5">Jelajahi Virtual YAYASAN HUSAINI MARYAM</h1>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="toggleVirtualFullscreen()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition inline-flex items-center gap-1.5">
+              <i class="fa-solid fa-expand"></i> <span>Layar Penuh</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+        <!-- Container Viewer 360° -->
+        <div id="vtour-wrapper" class="relative w-full h-[420px] sm:h-[520px] lg:h-[580px] rounded-3xl overflow-hidden border-2 border-slate-800 bg-slate-950 shadow-2xl select-none">
+          
+          <!-- Canvas Panorama 360 Derajat -->
+          <canvas id="vtour-canvas" class="w-full h-full block cursor-grab active:cursor-grabbing"></canvas>
+          <img id="vtour-image" alt="" class="pointer-events-none absolute inset-0 h-full w-full object-cover hidden" />
+          <video id="vtour-video" muted loop playsinline preload="none" class="pointer-events-none absolute inset-0 h-full w-full object-cover hidden"></video>
+
+          <!-- Overlay Hotspot Interaktif (Diposisikan Dinamis Mengikuti Sudut Pandang 360°) -->
+          <div id="vtour-hotspots-layer" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+
+          <!-- Panel Kartu Info Hotspot (Muncul saat Hotspot Info diklik) -->
+          <div id="vtour-info-card" class="hidden absolute bottom-20 left-4 right-4 sm:right-auto sm:w-96 bg-white/95 backdrop-blur-md text-slate-900 rounded-2xl p-5 shadow-2xl border border-emerald-200 z-20">
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <span class="text-[10px] font-extrabold uppercase tracking-wider bg-emerald-100 text-emeraldDeep px-2.5 py-0.5 rounded-full">Info Fasilitas</span>
+              <button onclick="closeVtourInfo()" class="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-xs">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <h3 id="vtour-info-title" class="font-extrabold text-base text-slate-900">Judul Fasilitas</h3>
+            <p id="vtour-info-desc" class="text-xs text-slate-600 leading-relaxed mt-1.5">Deskripsi fasilitas madrasah.</p>
+          </div>
+
+          <!-- Kontrol Putar / Jeda Bawah -->
+          <div class="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 max-w-[calc(100%-2rem)]">
+            <button onclick="toggleAutoRotate()" id="btn-autorotate-viewer" title="Jeda atau lanjutkan putaran" class="h-10 px-3 rounded-xl bg-slate-950/85 hover:bg-emeraldDeep text-white border border-white/15 flex items-center justify-center gap-2 shadow whitespace-nowrap">
+              <i class="fa-solid fa-pause text-xs"></i>
+              <span class="text-xs font-bold">Jeda</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bilah Pilihan 6 Lokasi Madrasah (Scene Selector Bar) -->
+        <div>
+          <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-3">Pilih Titik Lokasi Madrasah (6 Area):</h3>
+          <div id="vtour-scene-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </div>
+      </div>
+    </section>

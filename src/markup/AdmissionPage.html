@@ -1,0 +1,100 @@
+<section id="page-ppdb" class="page-view hidden page-animate">
+      <div class="page-heading bg-gradient-to-r from-emeraldDeep to-emeraldPrimary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 class="text-3xl font-extrabold" data-site-field="admissionPageTitle">Pendaftaran Peserta Didik Baru (PPDB)</h1>
+          <p class="text-emerald-100 text-sm mt-1" data-site-field="admissionDescription">Pilih lembaga pendaftaran: RA atau MTs Al-Husainy Maryam, maupun PAUD atau TPQ Ar-Rahman Melase.</p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white rounded-3xl p-6 sm:p-9 border border-slate-200 shadow-sm">
+          
+          <!-- Pilihan Unit Lembaga dengan Logo -->
+          <div class="flex items-center gap-4 pb-6 mb-6 border-b border-slate-100">
+            <div id="ppdb-logo-box" class="w-20 h-20 flex-shrink-0">
+              <img src="./images/logo-ra.png" data-site-image="logoRa" alt="Logo RA Al-Husainy Maryam" class="logo-mark w-full h-full object-contain">
+            </div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emeraldPrimary">Formulir PPDB Online</span>
+              <h2 id="ppdb-heading-unit" class="text-xl font-extrabold text-slate-900">RA Al-Husainy Maryam</h2>
+              <p class="text-xs text-slate-500">Setelah diklik kirim, data formulir langsung diteruskan ke WhatsApp Panitia (<span data-site-field="contactWhatsapp">0831-1228-2090</span>)</p>
+            </div>
+          </div>
+
+          <form onsubmit="submitPpdbToWhatsApp(event)" class="space-y-5">
+            <!-- Pilih salah satu dari empat lembaga -->
+            <div>
+              <label for="ppdb-unit" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Pilih Lembaga Pendaftaran</label>
+              <select id="ppdb-unit" onchange="onPpdbUnitChange()" class="w-full rounded-xl border border-slate-300 bg-cream px-4 py-3 text-sm font-extrabold text-slate-900 focus:border-emeraldPrimary outline-none">
+                <option value="RA Al-Husainy Maryam">1. RA Al-Husainy Maryam (Raudhatul Athfal / TK Islam)</option>
+                <option value="MTs Al-Husainy Maryam">2. MTs Al-Husainy Maryam (Madrasah Tsanawiyah / SMP Islam)</option>
+                <option value="PAUD Ar-Rahman Melase">3. PAUD Ar-Rahman Melase (Pendidikan Anak Usia Dini)</option>
+                <option value="TPQ Ar-Rahman Melase">4. TPQ Ar-Rahman Melase (Taman Pendidikan Al-Qur'an)</option>
+              </select>
+            </div>
+
+            <div class="border-t border-slate-100 pt-5">
+              <h3 class="text-sm font-extrabold text-slate-900">Data calon peserta didik</h3>
+              <p class="text-xs text-slate-500 mt-1">Isi nama dan data kelahiran sesuai dokumen identitas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ppdb-nama" class="block text-xs font-bold text-slate-700 mb-1.5">Nama Lengkap Calon Siswa</label>
+                <input type="text" id="ppdb-nama" required placeholder="Nama lengkap sesuai akta"
+                       class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+              </div>
+              <div>
+                <label for="ppdb-jk" class="block text-xs font-bold text-slate-700 mb-1.5">Jenis Kelamin</label>
+                <select id="ppdb-jk" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+                  <option value="Laki-laki">Laki-laki</option>
+                  <option value="Perempuan">Perempuan</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ppdb-ttl" class="block text-xs font-bold text-slate-700 mb-1.5">Tempat, Tanggal Lahir</label>
+                <input type="text" id="ppdb-ttl" required placeholder="Contoh: Lombok Barat, 10 Mei 2014"
+                       class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+              </div>
+              <div>
+                <label for="ppdb-asal" class="block text-xs font-bold text-slate-700 mb-1.5">Asal Sekolah Sebelumnya</label>
+                <input type="text" id="ppdb-asal" placeholder="Contoh: SDN 1 Batulayar / Belum Sekolah"
+                       class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+              </div>
+            </div>
+
+            <div class="border-t border-slate-100 pt-5">
+              <h3 class="text-sm font-extrabold text-slate-900">Data orang tua / wali</h3>
+              <p class="text-xs text-slate-500 mt-1">Pastikan nomor WhatsApp yang dicantumkan aktif untuk dihubungi panitia.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ppdb-ortu" class="block text-xs font-bold text-slate-700 mb-1.5">Nama Orang Tua / Wali</label>
+                <input type="text" id="ppdb-ortu" required placeholder="Nama Ayah / Ibu / Wali"
+                       class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+              </div>
+              <div>
+                <label for="ppdb-hp" class="block text-xs font-bold text-slate-700 mb-1.5">Nomor HP / WhatsApp Wali</label>
+                <input type="tel" id="ppdb-hp" required placeholder="08xxxxxxxxxx"
+                       class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none">
+              </div>
+            </div>
+
+            <div>
+              <label for="ppdb-alamat" class="block text-xs font-bold text-slate-700 mb-1.5">Alamat Lengkap</label>
+              <textarea id="ppdb-alamat" rows="2" required placeholder="Dusun, Desa, Kecamatan, Kabupaten..."
+                        class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-emeraldPrimary outline-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-extrabold py-4 rounded-2xl shadow-lg transition flex items-center justify-center gap-2.5 text-base">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>Kirim Formulir & Lanjut ke WhatsApp (083112282090)</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>

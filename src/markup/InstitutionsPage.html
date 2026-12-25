@@ -1,0 +1,358 @@
+<section id="page-lembaga" class="page-view hidden page-animate">
+      <div class="page-heading bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 class="text-3xl font-extrabold">Lembaga Pendidikan Naungan Yayasan</h1>
+          <p class="text-slate-300 text-sm mt-1">Pilih satuan pendidikan di bawah ini untuk melihat informasi lengkap</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mt-6">
+            <button id="btn-select-ra" onclick="selectInstitution('ra')" class="flex items-center gap-3.5 p-4 rounded-2xl border-2 text-left transition">
+              <div class="w-16 h-16 flex-shrink-0 bg-white rounded-full"><img src="./images/logo-ra.png" data-site-image="logoRa" alt="Logo RA Al-Husainy Maryam" class="logo-mark w-full h-full object-contain rounded-full"></div>
+              <div>
+                <span class="block text-xs font-bold uppercase opacity-80">Lembaga 1</span>
+                <span class="block text-base font-extrabold">RA Al-Husainy Maryam</span>
+              </div>
+            </button>
+
+            <button id="btn-select-mts" onclick="selectInstitution('mts')" class="flex items-center gap-3.5 p-4 rounded-2xl border-2 text-left transition">
+              <div class="w-16 h-16 flex-shrink-0 bg-white rounded-full"><img src="./images/logo-mts.jpg" data-site-image="logoMts" alt="Logo MTs Al-Husainy Maryam" class="logo-mark w-full h-full object-contain rounded-full"></div>
+              <div>
+                <span class="block text-xs font-bold uppercase opacity-80">Lembaga 2</span>
+                <span class="block text-base font-extrabold">MTs Al-Husainy Maryam</span>
+              </div>
+            </button>
+            <button id="btn-select-paud" onclick="selectInstitution('paud')" class="flex items-center gap-3.5 p-4 rounded-2xl border-2 text-left transition">
+              <div class="w-16 h-16 flex-shrink-0 bg-white rounded-full"><img src="./images/logo-paud-ar-rahman.jpeg" data-site-image="logoPaud" alt="Logo PAUD Ar-Rahman Melase" class="logo-mark w-full h-full object-contain rounded-full"></div>
+              <div>
+                <span class="block text-xs font-bold uppercase opacity-80">Lembaga 3</span>
+                <span class="block text-base font-extrabold">PAUD Ar-Rahman Melase</span>
+              </div>
+            </button>
+            <button id="btn-select-tpq" onclick="selectInstitution('tpq')" class="flex items-center gap-3.5 p-4 rounded-2xl border-2 text-left transition">
+              <div class="w-16 h-16 flex-shrink-0 bg-white rounded-full"><img src="./images/logo-tpq-ar-rahman.jpeg" data-site-image="logoTpq" alt="Logo TPQ Ar-Rahman Melase" class="logo-mark w-full h-full object-contain rounded-full"></div>
+              <div>
+                <span class="block text-xs font-bold uppercase opacity-80">Lembaga 4</span>
+                <span class="block text-base font-extrabold">TPQ Ar-Rahman Melase</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- ================================================================= -->
+        <!-- KONTEN LEMBAGA 1: RA AL-HUSAINY MARYAM                            -->
+        <!-- (Profil, Guru, Program, Visi Misi, Struktur Pengurus)             -->
+        <!-- ================================================================= -->
+        <div id="inst-container-ra" class="space-y-8">
+          <!-- Sub-Menu Tab Khusus RA -->
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+            <button onclick="switchRaSubTab('profil')" data-ra-tab="profil" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Profil RA</button>
+            <button onclick="switchRaSubTab('guru')" data-ra-tab="guru" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Daftar Guru</button>
+            <button onclick="switchRaSubTab('program')" data-ra-tab="program" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Program</button>
+            <button onclick="switchRaSubTab('visimisi')" data-ra-tab="visimisi" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Visi & Misi</button>
+            <button onclick="switchRaSubTab('prestasi')" data-ra-tab="prestasi" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Prestasi</button>
+            <button onclick="switchRaSubTab('struktur')" data-ra-tab="struktur" class="ra-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Struktur Pengurus</button>
+          </div>
+
+          <!-- 1.1 Profil RA -->
+          <div id="ra-panel-profil" class="ra-panel bg-white rounded-3xl p-7 sm:p-9 border border-purple-200 shadow-sm">
+            <div class="flex flex-col md:flex-row gap-7 items-center">
+              <div class="w-40 h-40 flex-shrink-0"><img src="./images/logo-ra.png" data-site-image="logoRa" alt="Logo RA Al-Husainy Maryam" class="logo-mark w-full h-full object-contain"></div>
+              <div class="space-y-3">
+                <span class="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full">Raudhatul Athfal (PAUD / TK Islam)</span>
+                <h2 class="text-2xl font-extrabold text-slate-900">Profil RA Al-Husainy Maryam</h2>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                  <span data-site-field="raProfile">RA Al-Husainy Maryam merupakan satuan pendidikan anak usia dini di bawah naungan Yayasan Husainy Maryam Melase, Batulayar, Lombok Barat. Kami menyelenggarakan pendidikan Kelompok A (usia 4–5 tahun) dan Kelompok B (usia 5–6 tahun) yang berfokus pada pembentukan karakter Islami, kecintaan terhadap Al-Qur'an, serta kesiapan belajar anak sejak dini dengan metode bermain sambil belajar.</span>
+                </p>
+                <div class="pt-2">
+                  <button onclick="openPpdb('RA Al-Husainy Maryam')" class="bg-purple-700 hover:bg-purple-800 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition">
+                    <i class="fa-solid fa-user-plus mr-1.5"></i> Daftar PPDB RA Sekarang
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 1.2 Daftar Guru RA (Dengan Foto Guru & Nama Guru) -->
+          <div id="ra-panel-guru" class="ra-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-purple-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Daftar Guru RA Al-Husainy Maryam</h2>
+            <p class="text-sm text-slate-600 mb-6">Pendidik ramah anak yang membimbing putra-putri Anda setiap hari.</p>
+            <div id="ra-teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+          </div>
+
+          <!-- 1.3 Program RA -->
+          <div id="ra-panel-program" class="ra-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-purple-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Program Unggulan RA Al-Husainy Maryam</h2>
+            <div id="ra-programs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-8 mb-4">Kegiatan RA</h3>
+            <div id="ra-activities-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+
+          <!-- 1.4 Visi & Misi RA -->
+          <div id="ra-panel-visimisi" class="ra-panel hidden bg-white rounded-3xl p-6 sm:p-9 border border-purple-200 shadow-sm">
+            <div class="mb-6 flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-purple-100 text-xl text-purple-700"><i class="fa-solid fa-compass"></i></span>
+              <div><p class="text-xs font-extrabold uppercase tracking-wider text-purple-700">Arah Pendidikan</p><h2 class="text-2xl font-extrabold text-slate-900">Visi &amp; Misi RA Al-Husainy Maryam</h2></div>
+            </div>
+            <div class="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+              <section class="rounded-2xl border border-purple-200 bg-gradient-to-br from-purple-50 to-white p-5 sm:p-6">
+                <span class="inline-flex items-center gap-2 rounded-full bg-purple-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-purple-800"><i class="fa-solid fa-eye"></i> Visi</span>
+                <p id="ra-vision" class="mt-4 text-lg font-extrabold leading-relaxed text-slate-800">Membentuk Anak Usia Dini yang Sehat, Cerdas, Ceria, Mandiri, dan Berakhlak Islami Sejak Dini.</p>
+                <div id="ra-vision-objectives-list" class="mt-3 space-y-2"></div>
+              </section>
+              <section class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                <h3 class="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wide text-slate-800"><i class="fa-solid fa-list-check text-purple-700"></i> Misi</h3>
+                <ol class="mt-4 space-y-3">
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-purple-100 text-xs font-extrabold text-purple-800">01</span><span id="ra-mission-1" class="text-sm leading-relaxed text-slate-700">Menanamkan nilai-nilai keimanan, ketakwaan, dan akhlak mulia dalam kegiatan sehari-hari.</span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-purple-100 text-xs font-extrabold text-purple-800">02</span><span id="ra-mission-2" class="text-sm leading-relaxed text-slate-700">Menyelenggarakan pembelajaran aktif dan menyenangkan sesuai tahap perkembangan anak.</span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-purple-100 text-xs font-extrabold text-purple-800">03</span><span id="ra-mission-3" class="text-sm leading-relaxed text-slate-700">Mengembangkan kreativitas, kemandirian, dan kesiapan anak memasuki jenjang pendidikan dasar.</span></li>
+                </ol>
+                <div id="ra-mission-objectives-list" class="mt-4 space-y-3"></div>
+                <div id="ra-objectives-list" class="mt-4 space-y-3"></div>
+              </section>
+            </div>
+          </div>
+
+          <div id="ra-panel-prestasi" class="ra-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-purple-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Prestasi RA Al-Husainy Maryam</h2>
+            <div id="ra-achievements-list" class="grid grid-cols-1 gap-4"></div>
+          </div>
+
+          <!-- 1.5 Struktur Pengurus RA -->
+          <div id="ra-panel-struktur" class="ra-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-purple-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Struktur Pengurus RA Al-Husainy Maryam</h2>
+            <div id="ra-structure-grid"></div>
+          </div>
+        </div>
+
+
+        <!-- ================================================================= -->
+        <!-- KONTEN LEMBAGA 2: MTs AL-HUSAINY MARYAM                           -->
+        <!-- (Profil, Guru, Kurikulum, Ekstrakurikuler, Prestasi)              -->
+        <!-- ================================================================= -->
+        <div id="inst-container-mts" class="hidden space-y-8">
+          <!-- Sub-Menu Tab Khusus MTs -->
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+            <button onclick="switchMtsSubTab('profil')" data-mts-tab="profil" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Profil MTs</button>
+            <button onclick="switchMtsSubTab('guru')" data-mts-tab="guru" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Daftar Guru</button>
+            <button onclick="switchMtsSubTab('kurikulum')" data-mts-tab="kurikulum" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Kurikulum</button>
+            <button onclick="switchMtsSubTab('ekskul')" data-mts-tab="ekskul" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Ekstrakurikuler</button>
+            <button onclick="switchMtsSubTab('prestasi')" data-mts-tab="prestasi" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Prestasi</button>
+            <button onclick="switchMtsSubTab('visimisi')" data-mts-tab="visimisi" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Visi &amp; Misi</button>
+            <button onclick="switchMtsSubTab('struktur')" data-mts-tab="struktur" class="mts-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Struktur Pengurus</button>
+          </div>
+
+          <!-- 2.1 Profil MTs -->
+          <div id="mts-panel-profil" class="mts-panel bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <div class="flex flex-col md:flex-row gap-7 items-center">
+              <div class="w-40 h-40 flex-shrink-0"><img src="./images/logo-mts.jpg" data-site-image="logoMts" alt="Logo MTs Al-Husainy Maryam" class="logo-mark w-full h-full object-contain"></div>
+              <div class="space-y-3">
+                <span class="bg-emerald-100 text-emeraldDeep text-xs font-bold px-3 py-1 rounded-full">Madrasah Tsanawiyah (Jenjang Kelas VII–IX)</span>
+                <h2 class="text-2xl font-extrabold text-slate-900">Profil MTs Al-Husainy Maryam</h2>
+                <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                  <span data-site-field="mtsProfile">MTs Al-Husainy Maryam adalah lembaga pendidikan tingkat menengah pertama yang memadukan ilmu pengetahuan umum dan ilmu agama Islam secara seimbang. Berlokasi di Melase, Batulayar, Lombok Barat, madrasah ini membina peserta didik dalam tahfidzul Qur'an, pembiasaan ibadah berjamaah, literasi sains dan teknologi, serta pembentukan karakter disiplin.</span>
+                </p>
+                <div class="pt-2">
+                  <button onclick="openPpdb('MTs Al-Husainy Maryam')" class="bg-emeraldDeep hover:bg-emeraldPrimary text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition">
+                    <i class="fa-solid fa-user-plus mr-1.5"></i> Daftar PPDB MTs Sekarang
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2.2 Daftar Guru MTs (Dengan Foto Guru & Nama Guru) -->
+          <div id="mts-panel-guru" class="mts-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Daftar Guru MTs Al-Husainy Maryam</h2>
+            <p class="text-sm text-slate-600 mb-6">Tenaga pendidik dan asatidz profesional pengampu mata pelajaran umum dan keagamaan.</p>
+            <div id="mts-teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+          </div>
+
+          <!-- 2.3 Struktur Pengurus MTs -->
+          <div id="mts-panel-struktur" class="mts-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Struktur Pengurus MTs Al-Husainy Maryam</h2>
+            <p class="text-sm text-slate-600 mb-7">Susunan kepengurusan dan pembagian tugas MTs Al-Husainy Maryam.</p>
+            <div id="mts-structure-grid"></div>
+          </div>
+
+          <!-- 2.4 Kurikulum MTs -->
+          <div id="mts-panel-kurikulum" class="mts-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Kurikulum MTs Al-Husainy Maryam</h2>
+            <div id="mts-curriculum-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+            <h3 class="text-lg font-extrabold text-slate-900 mt-8 mb-4">Mata Pelajaran</h3>
+            <div id="mts-subjects-list" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <!-- 2.5 Ekstrakurikuler MTs -->
+          <div id="mts-panel-ekskul" class="mts-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Kegiatan Ekstrakurikuler MTs</h2>
+            <div id="mts-extracurricular-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          </div>
+
+          <!-- 2.6 Prestasi MTs -->
+          <div id="mts-panel-prestasi" class="mts-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-emerald-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Prestasi Siswa & Madrasah MTs</h2>
+            <div id="mts-achievements-list" class="grid grid-cols-1 gap-4"></div>
+          </div>
+          <div id="mts-panel-visimisi" class="mts-panel hidden bg-white rounded-3xl p-6 sm:p-9 border border-emerald-200 shadow-sm">
+            <div class="mb-6 flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-100 text-xl text-emerald-700"><i class="fa-solid fa-compass"></i></span>
+              <div><p class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Arah Pendidikan</p><h2 class="text-2xl font-extrabold text-slate-900">Visi &amp; Misi MTs Al-Husainy Maryam</h2></div>
+            </div>
+            <div class="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+              <section class="rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white p-5 sm:p-6">
+                <span class="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-emerald-800"><i class="fa-solid fa-eye"></i> Visi</span>
+                <p id="mts-vision" class="mt-4 text-lg font-extrabold leading-relaxed text-slate-800"></p>
+                <div id="mts-vision-objectives-list" class="mt-3 space-y-2"></div>
+              </section>
+              <section class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                <h3 class="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wide text-slate-800"><i class="fa-solid fa-list-check text-emerald-700"></i> Misi</h3>
+                <ol class="mt-4 space-y-3">
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-extrabold text-emerald-800">01</span><span id="mts-mission-1" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-extrabold text-emerald-800">02</span><span id="mts-mission-2" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-extrabold text-emerald-800">03</span><span id="mts-mission-3" class="text-sm leading-relaxed text-slate-700"></span></li>
+                </ol>
+                <div id="mts-mission-objectives-list" class="mt-4 space-y-3"></div>
+                <div id="mts-objectives-list" class="mt-4 space-y-3"></div>
+              </section>
+            </div>
+          </div>
+        </div>
+
+        <div id="inst-container-paud" class="hidden space-y-8">
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+            <button onclick="switchPaudSubTab('profil')" data-paud-tab="profil" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Profil PAUD</button>
+            <button onclick="switchPaudSubTab('guru')" data-paud-tab="guru" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Daftar Guru</button>
+            <button onclick="switchPaudSubTab('program')" data-paud-tab="program" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Program</button>
+            <button onclick="switchPaudSubTab('kegiatan')" data-paud-tab="kegiatan" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Kegiatan</button>
+            <button onclick="switchPaudSubTab('visimisi')" data-paud-tab="visimisi" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Visi &amp; Misi</button>
+            <button onclick="switchPaudSubTab('prestasi')" data-paud-tab="prestasi" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Prestasi</button>
+            <button onclick="switchPaudSubTab('struktur')" data-paud-tab="struktur" class="paud-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Struktur Pengurus</button>
+          </div>
+          <div id="paud-panel-profil" class="paud-panel bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <div class="flex flex-col md:flex-row gap-7 items-center">
+              <div class="w-40 h-40 flex-shrink-0"><img src="./images/logo-paud-ar-rahman.jpeg" data-site-image="logoPaud" alt="Logo PAUD Ar-Rahman Melase" class="logo-mark w-full h-full object-contain"></div>
+              <div class="space-y-3">
+                <span class="bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full">Pendidikan Anak Usia Dini</span>
+                <h2 class="text-2xl font-extrabold text-slate-900">PAUD Ar-Rahman Melase</h2>
+                <p data-site-field="paudProfile" class="text-sm sm:text-base text-slate-600 leading-relaxed">PAUD Ar-Rahman Melase menaungi layanan pendidikan anak usia dini dengan perhatian pada tumbuh kembang, kesehatan, kecerdasan, keceriaan, dan pembiasaan akhlak Islami.</p>
+                <button onclick="openPpdb('PAUD Ar-Rahman Melase')" class="bg-sky-700 hover:bg-sky-800 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition"><i class="fa-solid fa-user-plus mr-1.5"></i> Tanyakan Pendaftaran PAUD</button>
+              </div>
+            </div>
+          </div>
+          <div id="paud-panel-guru" class="paud-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Daftar Guru PAUD Ar-Rahman Melase</h2>
+            <p class="text-sm text-slate-600 mb-6">Pendidik yang mendampingi kegiatan belajar dan tumbuh kembang anak.</p>
+            <div id="paud-teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+          </div>
+          <div id="paud-panel-program" class="paud-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Program PAUD Ar-Rahman Melase</h2>
+            <div id="paud-programs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+          </div>
+          <div id="paud-panel-kegiatan" class="paud-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Kegiatan Pembelajaran PAUD</h2>
+            <div id="paud-activities-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+          <div id="paud-panel-prestasi" class="paud-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Prestasi PAUD Ar-Rahman</h2>
+            <div id="paud-achievements-list" class="grid grid-cols-1 gap-4"></div>
+          </div>
+          <div id="paud-panel-visimisi" class="paud-panel hidden bg-white rounded-3xl p-6 sm:p-9 border border-sky-200 shadow-sm">
+            <div class="mb-6 flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-100 text-xl text-sky-700"><i class="fa-solid fa-compass"></i></span>
+              <div><p class="text-xs font-extrabold uppercase tracking-wider text-sky-700">Arah Pendidikan</p><h2 class="text-2xl font-extrabold text-slate-900">Visi &amp; Misi PAUD Ar-Rahman Melase</h2></div>
+            </div>
+            <div class="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+              <section class="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-5 sm:p-6">
+                <span class="inline-flex items-center gap-2 rounded-full bg-sky-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-sky-800"><i class="fa-solid fa-eye"></i> Visi</span>
+                <p id="paud-vision" class="mt-4 text-lg font-extrabold leading-relaxed text-slate-800"></p>
+                <div id="paud-vision-objectives-list" class="mt-3 space-y-2"></div>
+              </section>
+              <section class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                <h3 class="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wide text-slate-800"><i class="fa-solid fa-list-check text-sky-700"></i> Misi</h3>
+                <ol class="mt-4 space-y-3">
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-sky-100 text-xs font-extrabold text-sky-800">01</span><span id="paud-mission-1" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-sky-100 text-xs font-extrabold text-sky-800">02</span><span id="paud-mission-2" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-sky-100 text-xs font-extrabold text-sky-800">03</span><span id="paud-mission-3" class="text-sm leading-relaxed text-slate-700"></span></li>
+                </ol>
+                <div id="paud-mission-objectives-list" class="mt-4 space-y-3"></div>
+                <div id="paud-objectives-list" class="mt-4 space-y-3"></div>
+              </section>
+            </div>
+          </div>
+          <div id="paud-panel-struktur" class="paud-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-sky-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Struktur Pengurus PAUD Ar-Rahman Melase</h2>
+            <div id="paud-structure-grid"></div>
+          </div>
+        </div>
+
+        <div id="inst-container-tpq" class="hidden space-y-8">
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-4">
+            <button onclick="switchTpqSubTab('profil')" data-tpq-tab="profil" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Profil TPQ</button>
+            <button onclick="switchTpqSubTab('guru')" data-tpq-tab="guru" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Daftar Guru</button>
+            <button onclick="switchTpqSubTab('program')" data-tpq-tab="program" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Program Al-Qur'an</button>
+            <button onclick="switchTpqSubTab('kegiatan')" data-tpq-tab="kegiatan" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Kegiatan</button>
+            <button onclick="switchTpqSubTab('visimisi')" data-tpq-tab="visimisi" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Visi &amp; Misi</button>
+            <button onclick="switchTpqSubTab('prestasi')" data-tpq-tab="prestasi" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Prestasi</button>
+            <button onclick="switchTpqSubTab('struktur')" data-tpq-tab="struktur" class="tpq-sub-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">Struktur Pengurus</button>
+          </div>
+          <div id="tpq-panel-profil" class="tpq-panel bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <div class="flex flex-col md:flex-row gap-7 items-center">
+              <div class="w-40 h-40 flex-shrink-0"><img src="./images/logo-tpq-ar-rahman.jpeg" data-site-image="logoTpq" alt="Logo TPQ Ar-Rahman Melase" class="logo-mark w-full h-full object-contain"></div>
+              <div class="space-y-3">
+                <span class="bg-lime-100 text-lime-800 text-xs font-bold px-3 py-1 rounded-full">Taman Pendidikan Al-Qur'an</span>
+                <h2 class="text-2xl font-extrabold text-slate-900">TPQ Ar-Rahman Melase</h2>
+                <p data-site-field="tpqProfile" class="text-sm sm:text-base text-slate-600 leading-relaxed">TPQ Ar-Rahman Melase mendampingi anak-anak mengenal Al-Qur'an, membangun kebiasaan belajar agama, dan menumbuhkan akhlak Islami.</p>
+                <button onclick="openPpdb('TPQ Ar-Rahman Melase')" class="bg-lime-700 hover:bg-lime-800 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition"><i class="fa-solid fa-user-plus mr-1.5"></i> Tanyakan Pendaftaran TPQ</button>
+              </div>
+            </div>
+          </div>
+          <div id="tpq-panel-guru" class="tpq-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Daftar Guru TPQ Ar-Rahman Melase</h2>
+            <p class="text-sm text-slate-600 mb-6">Pengajar yang membimbing pembelajaran Al-Qur'an dan pembiasaan ibadah.</p>
+            <div id="tpq-teachers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+          </div>
+          <div id="tpq-panel-program" class="tpq-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Program TPQ Ar-Rahman Melase</h2>
+            <div id="tpq-programs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+          </div>
+          <div id="tpq-panel-kegiatan" class="tpq-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Kegiatan Pembelajaran TPQ</h2>
+            <div id="tpq-activities-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+          <div id="tpq-panel-prestasi" class="tpq-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Prestasi TPQ Ar-Rahman</h2>
+            <div id="tpq-achievements-list" class="grid grid-cols-1 gap-4"></div>
+          </div>
+          <div id="tpq-panel-visimisi" class="tpq-panel hidden bg-white rounded-3xl p-6 sm:p-9 border border-lime-200 shadow-sm">
+            <div class="mb-6 flex items-center gap-3">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-lime-100 text-xl text-lime-700"><i class="fa-solid fa-compass"></i></span>
+              <div><p class="text-xs font-extrabold uppercase tracking-wider text-lime-700">Arah Pendidikan</p><h2 class="text-2xl font-extrabold text-slate-900">Visi &amp; Misi TPQ Ar-Rahman Melase</h2></div>
+            </div>
+            <div class="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
+              <section class="rounded-2xl border border-lime-200 bg-gradient-to-br from-lime-50 to-white p-5 sm:p-6">
+                <span class="inline-flex items-center gap-2 rounded-full bg-lime-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-lime-800"><i class="fa-solid fa-eye"></i> Visi</span>
+                <p id="tpq-vision" class="mt-4 text-lg font-extrabold leading-relaxed text-slate-800"></p>
+                <div id="tpq-vision-objectives-list" class="mt-3 space-y-2"></div>
+              </section>
+              <section class="rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:p-6">
+                <h3 class="flex items-center gap-2 text-sm font-extrabold uppercase tracking-wide text-slate-800"><i class="fa-solid fa-list-check text-lime-700"></i> Misi</h3>
+                <ol class="mt-4 space-y-3">
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-lime-100 text-xs font-extrabold text-lime-800">01</span><span id="tpq-mission-1" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-lime-100 text-xs font-extrabold text-lime-800">02</span><span id="tpq-mission-2" class="text-sm leading-relaxed text-slate-700"></span></li>
+                  <li class="flex items-start gap-3 rounded-xl bg-white p-3"><span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-lime-100 text-xs font-extrabold text-lime-800">03</span><span id="tpq-mission-3" class="text-sm leading-relaxed text-slate-700"></span></li>
+                </ol>
+                <div id="tpq-mission-objectives-list" class="mt-4 space-y-3"></div>
+                <div id="tpq-objectives-list" class="mt-4 space-y-3"></div>
+              </section>
+            </div>
+          </div>
+          <div id="tpq-panel-struktur" class="tpq-panel hidden bg-white rounded-3xl p-7 sm:p-9 border border-lime-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-slate-900 mb-6">Struktur Pengurus TPQ Ar-Rahman Melase</h2>
+            <div id="tpq-structure-grid"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>

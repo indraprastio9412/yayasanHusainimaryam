@@ -1,0 +1,136 @@
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-[76px]">
+        <!-- Logo Utama Yayasan -->
+        <button onclick="navigateTo('beranda')" class="flex min-w-0 items-center gap-2 sm:gap-3 text-left group focus:outline-none">
+          <div class="w-10 h-10 sm:w-14 sm:h-14 flex-shrink-0 group-hover:scale-105 transition-transform">
+            <img src="./images/logo-husama.jpeg" data-site-image="logoFoundation" alt="Logo Yayasan Husainy Maryam" class="logo-mark w-full h-full object-contain">
+          </div>
+          <div class="min-w-0">
+            <span class="block text-[10px] sm:text-[11px] font-extrabold tracking-wider text-amber-600 uppercase leading-none">
+              YAYASAN HUSAINY MARYAM
+            </span>
+            <span class="block text-[12px] sm:text-lg font-extrabold text-emeraldDeep leading-tight mt-0.5">
+              RA &amp; MTs • PAUD &amp; TPQ Ar-Rahman
+            </span>
+            <span class="site-location block text-[11px] font-medium text-slate-500 leading-none mt-0.5">
+              Melase • Batulayar • Lombok Barat
+            </span>
+          </div>
+        </button>
+
+        <!-- Navigasi Desktop -->
+        <nav class="hidden xl:flex items-center gap-0.5" aria-label="Navigasi Utama">
+          <button onclick="navigateTo('beranda')" data-nav="beranda" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition">
+            Beranda
+          </button>
+
+          <button onclick="navigateTo('profil')" data-nav="profil" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition">
+            Profil Yayasan
+          </button>
+
+          <div class="relative group">
+            <button onclick="navigateTo('lembaga')" data-nav="lembaga" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition inline-flex items-center gap-1.5">
+              <span>Lembaga</span>
+              <i class="fa-solid fa-chevron-down text-[10px]"></i>
+            </button>
+            <div class="absolute left-0 top-full pt-2 w-80 hidden group-hover:block group-focus-within:block z-50">
+              <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
+                <button onclick="openLembaga('ra', 'profil')" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-purple-50 text-left transition">
+                  <div class="w-11 h-11 flex-shrink-0"><img src="./images/logo-ra.png" data-site-image="logoRa" alt="Logo RA Al-Husainy Maryam" class="logo-mark w-full h-full object-contain"></div>
+                  <div>
+                    <span class="block text-xs font-extrabold text-purple-900">1. RA Al-Husainy Maryam</span>
+                    <span class="block text-[11px] text-slate-500">Profil, Guru, Program, Visi Misi, Struktur</span>
+                  </div>
+                </button>
+                <button onclick="openLembaga('mts', 'profil')" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-emerald-50 text-left transition">
+                  <div class="w-11 h-11 flex-shrink-0"><img src="./images/logo-mts.jpg" data-site-image="logoMts" alt="Logo MTs Al-Husainy Maryam" class="logo-mark w-full h-full object-contain"></div>
+                  <div>
+                    <span class="block text-xs font-extrabold text-emeraldDeep">2. MTs Al-Husainy Maryam</span>
+                    <span class="block text-[11px] text-slate-500">Profil, Guru, Kurikulum, Ekskul, Prestasi, Struktur</span>
+                  </div>
+                </button>
+                <button onclick="openLembaga('paud', 'profil')" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-sky-50 text-left transition">
+                  <div class="w-11 h-11 flex-shrink-0"><img src="./images/logo-paud-ar-rahman.jpeg" data-site-image="logoPaud" alt="Logo PAUD Ar-Rahman Melase" class="logo-mark w-full h-full object-contain"></div>
+                  <div><span class="block text-xs font-extrabold text-sky-900">3. PAUD Ar-Rahman Melase</span>                  <span class="block text-[11px] text-slate-500">Profil, Guru, Program, Kegiatan, Struktur</span></div>
+                </button>
+                <button onclick="openLembaga('tpq', 'profil')" class="w-full flex items-center gap-3 p-2.5 rounded-xl hover:bg-lime-50 text-left transition">
+                  <div class="w-11 h-11 flex-shrink-0"><img src="./images/logo-tpq-ar-rahman.jpeg" data-site-image="logoTpq" alt="Logo TPQ Ar-Rahman Melase" class="logo-mark w-full h-full object-contain"></div>
+                  <div><span class="block text-xs font-extrabold text-lime-900">4. TPQ Ar-Rahman Melase</span><span class="block text-[11px] text-slate-500">Profil, Guru, Program, Kegiatan, Struktur</span></div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button onclick="navigateTo('virtual')" data-nav="virtual" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition inline-flex items-center gap-1.5">
+            <i class="fa-solid fa-vr-cardboard text-amber-500"></i>
+            <span>Virtual Tour YAYASAN HUSAINI MARYAM</span>
+          </button>
+
+          <button onclick="navigateTo('berita')" data-nav="berita" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition">
+            Berita &amp; Galeri
+          </button>
+
+          <button onclick="navigateTo('kontak')" data-nav="kontak" class="nav-btn px-2.5 py-2 rounded-xl text-xs font-semibold transition">
+            Kontak
+          </button>
+        </nav>
+
+        <!-- Tombol CTA Oranye Membulat & Hamburger Mobile -->
+        <div class="flex items-center gap-2">
+          <button onclick="navigateTo('ppdb')" class="hidden sm:inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white text-xs font-extrabold px-4 py-2.5 rounded-full shadow-md shadow-amber-500/20 transition">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Daftar PPDB</span>
+          </button>
+          <button onclick="navigateTo('admin')" class="hidden xl:inline-flex items-center gap-2 rounded-full border border-emerald-200 px-3.5 py-2.5 text-xs font-bold text-emeraldDeep hover:bg-emerald-50 transition">
+            <i class="fa-solid fa-lock"></i>
+            <span>Login Admin</span>
+          </button>
+
+          <button onclick="toggleMobileMenu()" class="xl:hidden p-3 rounded-xl text-slate-700 hover:bg-slate-100" aria-label="Buka Menu" aria-controls="mobile-menu" aria-expanded="false">
+            <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-1.5 shadow-xl">
+      <button onclick="navigateTo('beranda')" data-nav-mobile="beranda" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-house w-5 text-center"></i> Beranda
+      </button>
+      <button onclick="navigateTo('profil')" data-nav-mobile="profil" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-landmark w-5 text-center"></i> Profil Yayasan
+      </button>
+      <div class="bg-slate-50 rounded-2xl p-2 space-y-1">
+        <div class="px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400">Lembaga Pendidikan</div>
+        <button onclick="openLembaga('ra', 'profil')" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-purple-900 hover:bg-purple-100/70 flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-purple-600"></span> 1. RA Al-Husainy Maryam
+        </button>
+        <button onclick="openLembaga('mts', 'profil')" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-emeraldDeep hover:bg-emerald-100/70 flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-emeraldPrimary"></span> 2. MTs Al-Husainy Maryam
+        </button>
+        <button onclick="openLembaga('paud', 'profil')" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-sky-900 hover:bg-sky-100/70 flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-sky-600"></span> 3. PAUD Ar-Rahman Melase
+        </button>
+        <button onclick="openLembaga('tpq', 'profil')" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-lime-900 hover:bg-lime-100/70 flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-lime-600"></span> 4. TPQ Ar-Rahman Melase
+        </button>
+      </div>
+      <button onclick="navigateTo('virtual')" data-nav-mobile="virtual" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-vr-cardboard w-5 text-center text-amber-500"></i> Virtual Tour YAYASAN HUSAINI MARYAM
+      </button>
+      <button onclick="navigateTo('berita')" data-nav-mobile="berita" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-images w-5 text-center"></i> Berita &amp; Galeri
+      </button>
+      <button onclick="navigateTo('ppdb')" data-nav-mobile="ppdb" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-file-signature w-5 text-center"></i> Daftar PPDB Online
+      </button>
+      <button onclick="navigateTo('kontak')" data-nav-mobile="kontak" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-location-dot w-5 text-center"></i> Kontak
+      </button>
+      <button onclick="navigateTo('admin')" data-nav-mobile="admin" class="mobile-nav-btn w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3">
+        <i class="fa-solid fa-lock w-5 text-center"></i> Login Admin
+      </button>
+    </div>
+  </header>

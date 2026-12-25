@@ -1,0 +1,3092 @@
+{
+  "teachers": {
+    "ra": [
+      {
+        "id": "ec01eb7c-da48-4d23-8ad1-82fe598aab14",
+        "name": "SUHAILI ,S. Pd,",
+        "role": "Kepala Madrasah",
+        "photo": ""
+      },
+      {
+        "id": "182a3f36-11ef-4af6-8f22-4287c1071aea",
+        "name": "HANI MALKAN",
+        "role": "Guru Kelas RA",
+        "photo": ""
+      },
+      {
+        "id": "f794294a-016e-447d-b2ea-73da874a3920",
+        "name": "FUZIATI S.Pd",
+        "role": "Guru Kelas RA",
+        "photo": ""
+      },
+      {
+        "id": "aa97a60c-af6c-4738-acc3-5c221fc7f27a",
+        "name": "HIDAYATIKA",
+        "role": "Guru Kelas RA",
+        "photo": ""
+      },
+      {
+        "id": "5ac30de7-f85b-4fd3-9be1-44af7964467f",
+        "name": "BAIQ RIA MULIANI",
+        "role": "Guru Kelas RA",
+        "photo": ""
+      }
+    ],
+    "mts": [],
+    "paud": [
+      {
+        "id": "paud-teacher-1",
+        "name": "kiswahanh",
+        "role": "Kepala PAUD Ar-Rahman Melase",
+        "photo": "./uploads/dc8f88e51b522220d3e9b4746fbba350.jpg"
+      },
+      {
+        "id": "paud-teacher-2",
+        "name": "dina",
+        "role": "Guru PAUD Ar-Rahman Melase",
+        "photo": "./uploads/827faebcdce8f2195a27e2451beb3a3f.jpg"
+      },
+      {
+        "id": "paud-teacher-3",
+        "name": "azwanda",
+        "role": "Guru PAUD Ar-Rahman Melase",
+        "photo": "./uploads/18cf574f0d3a7095adc36bd3b16e56cf.jpg"
+      }
+    ],
+    "tpq": [
+      {
+        "id": "tpq-teacher-1",
+        "name": "indra prastio",
+        "role": "Pengajar Utama TPQ Ar-Rahman Melase",
+        "photo": "./uploads/2e0c53c6f1cd980d961f3c6b4a790387.jpg"
+      },
+      {
+        "id": "tpq-teacher-2",
+        "name": "zuhdiwahyudi",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/7d7c695f01a0162a0ace44d4056a0c56.jpg"
+      },
+      {
+        "id": "tpq-teacher-3",
+        "name": "rian pebrianto",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/47bfd5bf08c503f0476628f065796349.jpg"
+      },
+      {
+        "id": "tpq-teacher-4",
+        "name": "danil pratama",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/71bb475f86e45cf25f35a8b4a88a3047.jpg"
+      },
+      {
+        "id": "tpq-teacher-5",
+        "name": "padly",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/b040696af0f1d020c8f6e1905b9e90f8.jpg"
+      },
+      {
+        "id": "tpq-teacher-6",
+        "name": "pia",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/69d65eeb4832c81e109349385c82c289.jpg"
+      },
+      {
+        "id": "tpq-teacher-7",
+        "name": "pera",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/a30f4e9c15b20946555a36aaa87e012b.jpg"
+      },
+      {
+        "id": "tpq-teacher-8",
+        "name": "linda",
+        "role": "Pengajar TPQ Ar-Rahman Melase",
+        "photo": "./uploads/40db408096ea54872206f05a3cdb28f1.jpg"
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "ng-1",
+      "category": "RA",
+      "type": "Berita ",
+      "date": "25 November 2026",
+      "title": "Membangun Semangat Belajar Melalui Kegiatan Kelompok di Kelas",
+      "image": "./uploads/be005aed8c6e76995f69e1bd59e2ca55.jpg",
+      "desc": "Kegiatan pembelajaran di dalam kelas berlangsung dengan penuh semangat dan antusiasme. Para siswa terlihat mengikuti proses pembelajaran dengan bimbingan guru dalam suasana yang nyaman, menyenangkan, dan penuh kebersamaan. Melalui metode pembelajaran yang interaktif, siswa diberikan kesempatan untuk berpartisipasi secara aktif, menyampaikan pendapat, serta mengembangkan kemampuan dalam memahami materi yang disampaikan.\n\nKegiatan ini tidak hanya bertujuan untuk meningkatkan pengetahuan dan wawasan siswa, tetapi juga melatih keberanian, rasa percaya diri, kedisiplinan, serta kemampuan berkomunikasi. Dengan adanya suasana belajar yang aktif dan menyenangkan, diharapkan para siswa semakin termotivasi untuk terus belajar, mengembangkan potensi diri, dan meraih prestasi yang lebih baik di masa mendatang."
+    },
+    {
+      "id": "ng-2",
+      "category": "RA",
+      "type": "Galeri Kegiatan",
+      "date": "14 November 2026",
+      "title": "Kegiatan Pembelajaran Interaktif untuk Meningkatkan Semangat Belajar Siswa",
+      "image": "./uploads/76f6b0339949c103116cc19f625f770b.jpg",
+      "desc": "Suasana pembelajaran terlihat penuh keakraban ketika para siswa mengikuti kegiatan belajar bersama di dalam kelas. Dengan posisi duduk melingkar, siswa mendapatkan kesempatan untuk berinteraksi secara langsung, memperhatikan arahan guru, serta mengikuti setiap proses pembelajaran dengan baik. Kegiatan belajar seperti ini menjadi salah satu upaya untuk menciptakan lingkungan pendidikan yang aktif, komunikatif, dan menyenangkan bagi seluruh siswa.\n\nSelain memperoleh pengetahuan melalui materi pembelajaran, siswa juga dilatih untuk membangun sikap saling menghargai, bekerja sama, mendengarkan pendapat orang lain, serta menumbuhkan rasa percaya diri. Dukungan dan pendampingan guru menjadi bagian penting dalam menciptakan suasana belajar yang positif. Diharapkan melalui kegiatan ini, para siswa dapat tumbuh menjadi pribadi yang lebih mandiri, kreatif, disiplin, dan memiliki semangat tinggi dalam menuntut ilmu."
+    },
+    {
+      "id": "ng-3",
+      "category": "Yayasan",
+      "type": "berita kunjungan mahasiswa kkn unqhba bagu",
+      "date": "4 Desember 2026",
+      "title": "Mempererat Kebersamaan dan Silaturahmi di Lingkungan Pendidikan bersama kkn uniqhba bagu",
+      "image": "./uploads/d58d1f9db5cfdf0c0d2e716e69a837bb.jpg",
+      "desc": "Kebersamaan antara siswa dan mahasiswa terlihat dalam suasana penuh keakraban dan keceriaan. Kegiatan ini menjadi salah satu momen positif dalam lingkungan pendidikan yang dapat mempererat hubungan silaturahmi serta membangun interaksi yang baik antara peserta didik dan kalangan mahasiswa. Melalui kebersamaan tersebut, tercipta suasana yang mendukung semangat belajar, saling mengenal, dan berbagi pengalaman dalam dunia pendidikan.\n\nKegiatan seperti ini juga memberikan gambaran pentingnya membangun hubungan dan kepedulian antargenerasi dalam mendukung kemajuan pendidikan. Kehadiran mahasiswa di tengah lingkungan siswa diharapkan dapat memberikan motivasi dan inspirasi agar para siswa semakin bersemangat dalam menuntut ilmu serta memiliki cita-cita yang tinggi. Dengan adanya kebersamaan dan dukungan dari berbagai pihak, diharapkan tercipta lingkungan pendidikan yang positif, harmonis, dan mampu mendorong generasi muda untuk terus berkembang serta meraih masa depan yang lebih baik."
+    },
+    {
+      "id": "23ef06c2-8a9f-49d3-a276-07d75a4db3d9",
+      "title": "BELAJAR SAMBIL BERMAIN",
+      "category": "PAUD",
+      "type": "KEGIATAN BELAJAR",
+      "date": "13 DESEMBER",
+      "desc": "",
+      "image": "./uploads/98e86fa0769e06a78bd12a3ec2411069.jpg"
+    }
+  ],
+  "programs": {
+    "ra": [
+      {
+        "id": "ra-program-1",
+        "title": "Tahfidz & Iqra' Ceria",
+        "description": "Hafalan surat-surat pendek Juz 'Amma, doa harian, hadits pendek, dan pengenalan huruf hijaiyah."
+      },
+      {
+        "id": "ra-program-2",
+        "title": "Praktik Ibadah & Manasik",
+        "description": "Pembiasaan gerakan dan bacaan wudhu, shalat dhuha berjamaah, serta peragaan manasik haji cilik."
+      },
+      {
+        "id": "ra-program-3",
+        "title": "Calistung & Kreativitas",
+        "description": "Pengenalan membaca, menulis, berhitung dasar, seni mewarnai, serta pengembangan motorik anak."
+      }
+    ],
+    "mts": [
+      {
+        "id": "mts-curriculum-1",
+        "title": "Kurikulum Nasional Kemenag RI",
+        "description": "Menerapkan Kurikulum Merdeka Madrasah untuk mata pelajaran umum dan rumpun Pendidikan Agama Islam."
+      },
+      {
+        "id": "mts-curriculum-2",
+        "title": "Kurikulum Kepesantrenan & Tahfidz",
+        "description": "Program unggulan setoran tahfidz Al-Qur'an harian, kajian kitab kuning dasar, serta pembiasaan shalat berjamaah."
+      }
+    ],
+    "paud": [
+      {
+        "id": "paud-program-1",
+        "title": "Tumbuh Kembang Anak",
+        "description": "Mendukung perkembangan fisik, sosial, emosional, bahasa, dan kemandirian anak melalui kegiatan yang sesuai usia."
+      },
+      {
+        "id": "paud-program-2",
+        "title": "Belajar Sambil Bermain",
+        "description": "Pengenalan kemampuan dasar dan kreativitas melalui aktivitas belajar yang menyenangkan."
+      },
+      {
+        "id": "paud-program-3",
+        "title": "Pembiasaan Islami",
+        "description": "Mengenalkan doa harian, sopan santun, dan kebiasaan baik dalam kegiatan sehari-hari."
+      }
+    ],
+    "tpq": [
+      {
+        "id": "tpq-program-1",
+        "title": "Iqra' dan Baca Al-Qur'an",
+        "description": "Pendampingan pengenalan huruf hijaiyah dan latihan membaca Al-Qur'an secara bertahap."
+      },
+      {
+        "id": "tpq-program-2",
+        "title": "Hafalan Surat Pendek",
+        "description": "Mengenalkan dan melatih hafalan surat-surat pendek sesuai kemampuan peserta didik."
+      },
+      {
+        "id": "tpq-program-3",
+        "title": "Doa dan Adab Islami",
+        "description": "Membiasakan doa harian, adab belajar, dan perilaku terpuji."
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "id": "subject-1",
+      "name": "Matematika"
+    },
+    {
+      "id": "subject-2",
+      "name": "IPA Terpadu"
+    },
+    {
+      "id": "subject-3",
+      "name": "IPS"
+    },
+    {
+      "id": "subject-4",
+      "name": "Bahasa Indonesia"
+    },
+    {
+      "id": "subject-5",
+      "name": "Bahasa Inggris"
+    },
+    {
+      "id": "subject-6",
+      "name": "Informatika"
+    },
+    {
+      "id": "subject-7",
+      "name": "Al-Qur'an Hadits"
+    },
+    {
+      "id": "subject-8",
+      "name": "Aqidah Akhlak"
+    },
+    {
+      "id": "subject-9",
+      "name": "Fiqih"
+    },
+    {
+      "id": "subject-10",
+      "name": "Bahasa Arab"
+    }
+  ],
+  "activities": {
+    "ra": [
+      {
+        "id": "ra-activity-1",
+        "title": "Belajar Sambil Bermain",
+        "description": "Kegiatan belajar yang menyenangkan dan sesuai tahap perkembangan anak."
+      },
+      {
+        "id": "ra-activity-2",
+        "title": "Praktik Ibadah",
+        "description": "Pembiasaan doa harian, wudhu, dan shalat berjamaah."
+      }
+    ],
+    "mts": [
+      {
+        "id": "mts-activity-1",
+        "title": "Pramuka Madrasah",
+        "description": "Melatih kedisiplinan, kepemimpinan, dan kemandirian siswa di alam terbuka."
+      },
+      {
+        "id": "mts-activity-2",
+        "title": "Hadrah & Marawis",
+        "description": "Seni musik Islami dan shalawat untuk menyemarakkan syiar Islam di madrasah."
+      },
+      {
+        "id": "mts-activity-3",
+        "title": "Muhadhoroh & Tilawah",
+        "description": "Latihan pidato 3 bahasa dan seni baca Al-Qur'an."
+      },
+      {
+        "id": "mts-activity-4",
+        "title": "Futsal & Bola Voli",
+        "description": "Pembinaan kebugaran jasmani dan sportivitas tim olahraga madrasah."
+      },
+      {
+        "id": "mts-activity-5",
+        "title": "Klub Olimpiade (KSM)",
+        "description": "Bimbingan intensif persiapan Kompetisi Sains Madrasah bidang Matematika dan IPA."
+      },
+      {
+        "id": "mts-activity-6",
+        "title": "Palang Merah Remaja (PMR)",
+        "description": "Edukasi pertolongan pertama, kepedulian sosial, dan kesehatan lingkungan."
+      }
+    ],
+    "paud": [
+      {
+        "id": "paud-activity-1",
+        "title": "Kreativitas dan Motorik",
+        "description": "Menggambar, mewarnai, bernyanyi, dan permainan untuk melatih kreativitas serta koordinasi anak."
+      },
+      {
+        "id": "paud-activity-2",
+        "title": "Belajar Bersama",
+        "description": "Kegiatan kelompok yang melatih komunikasi, kerja sama, dan rasa percaya diri."
+      }
+    ],
+    "tpq": [
+      {
+        "id": "tpq-activity-1",
+        "title": "Belajar Membaca Al-Qur'an",
+        "description": "Latihan membaca dengan bimbingan dan pengulangan sesuai kemampuan masing-masing."
+      },
+      {
+        "id": "tpq-activity-2",
+        "title": "Pembiasaan Ibadah",
+        "description": "Mengenalkan doa, adab, dan praktik ibadah dasar dalam suasana belajar yang ramah."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "image": "",
+      "institution": "mts",
+      "id": "achievement-1",
+      "level": "Tingkat Kabupaten Lombok Barat",
+      "title": "Juara Harapan I Kompetisi Sains Madrasah (KSM) Bidang Matematika Terintegrasi",
+      "description": "Diraih oleh kontingen siswa kelas VIII MTs Al-Husainy Maryam."
+    },
+    {
+      "image": "",
+      "institution": "mts",
+      "id": "achievement-2",
+      "level": "Tingkat Kecamatan Batulayar",
+      "title": "Juara 1 Lomba Musabaqah Hifdzil Qur'an (MHQ) 3 Juz",
+      "description": "Dalam rangka Peringatan Hari Santri Nasional Kecamatan Batulayar."
+    },
+    {
+      "image": "",
+      "institution": "mts",
+      "id": "achievement-3",
+      "level": "Tingkat Kecamatan Batulayar",
+      "title": "Juara 2 Lomba Pidato Bahasa Arab & Gerak Jalan Pramuka",
+      "description": "Regu Putra & Putri MTs Al-Husainy Maryam Melase."
+    }
+  ],
+  "objectives": {
+    "yayasan": [],
+    "ra": [
+      {
+        "id": "6f5dec4d-feb5-43d1-953d-6fc8c4c72b5e",
+        "type": "Misi",
+        "text": "Menumbuhkan rasa peduli terhadap lingkungan\n"
+      },
+      {
+        "id": "edac29ef-02f6-4e0f-81c4-1631a6bbb5e4",
+        "type": "Tujuan",
+        "text": "Menumbuhkan sikap dan prilaku religius di lingkungan sekolah dan luar sekolah\n\nTerwujudnya sikap kerja keras dan tanggung jawab serta menyelesaikan tugas tepat waktu\n\nTerciptanya sejlliangat keunggulan prestasi dibidang akademik dan non akademik\n \nTerciptanya lingkungan sekolah yang aman, rapi, bersih, indah, nyaman dan asri"
+      }
+    ],
+    "mts": [
+      {
+        "id": "56373a71-397a-46d3-a17c-9c58d4794aa6",
+        "type": "Misi",
+        "text": "Meningkatkan mutu pendiidkan dan profesionalisme tenaga pendiidkan "
+      },
+      {
+        "id": "10f0edf4-1a15-4b38-bb33-7af41db336ae",
+        "type": "Misi",
+        "text": "Mengembangkan potensi peserta didik berdasarkan kearifan lokal"
+      },
+      {
+        "id": "9b661208-2f32-4742-a949-9e0b5d14b74e",
+        "type": "Misi",
+        "text": "Mendorong peserta didik menjadi insan yang mandiri, peduli, danberdaya saing"
+      },
+      {
+        "id": "4d2b9062-37bf-41bb-a565-06023b9ac401",
+        "type": "Misi",
+        "text": "Menjalani kerja sama  dengan orang tua, masyarakat,dan lembaga lain"
+      }
+    ],
+    "paud": [
+      {
+        "id": "3e0bf43e-150c-4bd3-b990-92efb8a46541",
+        "type": "Misi",
+        "text": "Membekali peserta didik dengan pengetahuan dan keterampilan"
+      },
+      {
+        "id": "951ee52f-2bac-457f-99fd-20bea5280390",
+        "type": "Tujuan",
+        "text": "Untuk mencetak peserta didik yang taat kepada Tuhan Yang Maha Esa, Membetuk generasi yang berwawasan dengan IPTEK yang religius, Menjadi peserta didik yang mengedepankan sikap nasionalisme dan patriotisme,\nMembekali peserta didik dengan penegtahuan luah dan trampil."
+      }
+    ],
+    "tpq": []
+  },
+  "pageText": [
+    {
+      "id": "static-jpf1qo",
+      "key": "page-beranda/div-0/div-0/div-0/div-2/div-0/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · Pendidikan Islami di Batulayar",
+      "text": " Pendidikan Islami di Batulayar\n                  "
+    },
+    {
+      "id": "static-1ja888y",
+      "key": "page-beranda/div-0/div-0/div-0/div-2/div-0/div-0/div-0/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Kenali Lembaga",
+      "text": "\n                      Kenali Lembaga\n                    "
+    },
+    {
+      "id": "static-m5nqtz",
+      "key": "page-beranda/div-0/div-0/div-0/div-2/div-0/div-0/div-0/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PPDB",
+      "text": "\n                      Daftar PPDB "
+    },
+    {
+      "id": "static-1xthi33",
+      "key": "page-beranda/div-0/div-0/div-1/div-1/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · MTs AL-HUSAINY MARYAM",
+      "text": " MTs AL-HUSAINY MARYAM\n                "
+    },
+    {
+      "id": "static-q6u99",
+      "key": "page-beranda/div-0/div-0/div-1/div-1/div-0/div-0/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil MTs Al-Husainy Maryam",
+      "text": "\n                    Profil MTs Al-Husainy Maryam\n                  "
+    },
+    {
+      "id": "static-o608t7",
+      "key": "page-beranda/div-0/div-0/div-1/div-1/div-0/div-0/button-1/text-1",
+      "page": "Beranda",
+      "label": "button · Jelajah Madrasah 360°",
+      "text": " Jelajah Madrasah 360°\n                  "
+    },
+    {
+      "id": "static-kmcvbm",
+      "key": "page-beranda/div-0/div-0/div-2/div-1/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · RA AL-HUSAINY MARYAM",
+      "text": " RA AL-HUSAINY MARYAM\n                "
+    },
+    {
+      "id": "static-1botezs",
+      "key": "page-beranda/div-0/div-0/div-2/div-1/div-0/div-0/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil RA Al-Husainy Maryam",
+      "text": "\n                    Profil RA Al-Husainy Maryam\n                  "
+    },
+    {
+      "id": "static-1743f1",
+      "key": "page-beranda/div-0/div-0/div-2/div-1/div-0/div-0/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PPDB RA",
+      "text": "\n                    Daftar PPDB RA\n                  "
+    },
+    {
+      "id": "static-86yl7h",
+      "key": "page-beranda/div-0/div-0/div-3/div-1/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · PAUD AR-RAHMAN MELASE",
+      "text": " PAUD AR-RAHMAN MELASE\n                "
+    },
+    {
+      "id": "static-1uxkdif",
+      "key": "page-beranda/div-0/div-0/div-3/div-1/div-0/div-0/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil PAUD Ar-Rahman",
+      "text": "\n                    Profil PAUD Ar-Rahman\n                  "
+    },
+    {
+      "id": "static-11clhle",
+      "key": "page-beranda/div-0/div-0/div-3/div-1/div-0/div-0/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PAUD",
+      "text": "\n                    Daftar PAUD\n                  "
+    },
+    {
+      "id": "static-2ssm5k",
+      "key": "page-beranda/div-0/div-0/div-4/div-1/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · TPQ AR-RAHMAN MELASE",
+      "text": " TPQ AR-RAHMAN MELASE\n                "
+    },
+    {
+      "id": "static-ttsvp6",
+      "key": "page-beranda/div-0/div-0/div-4/div-1/div-0/div-0/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil TPQ Ar-Rahman",
+      "text": "\n                    Profil TPQ Ar-Rahman\n                  "
+    },
+    {
+      "id": "static-1l75hf3",
+      "key": "page-beranda/div-0/div-0/div-4/div-1/div-0/div-0/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar TPQ",
+      "text": "\n                    Daftar TPQ\n                  "
+    },
+    {
+      "id": "static-1v05w53",
+      "key": "page-beranda/div-0/div-1/div-0/div-0/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Akreditasi",
+      "text": "Akreditasi"
+    },
+    {
+      "id": "static-1azgccg",
+      "key": "page-beranda/div-0/div-1/div-0/div-1/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Siswa Aktif",
+      "text": "Siswa Aktif"
+    },
+    {
+      "id": "static-1o2omkp",
+      "key": "page-beranda/div-0/div-1/div-0/div-2/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Guru & Staf",
+      "text": "Guru & Staf"
+    },
+    {
+      "id": "static-1jjj1ki",
+      "key": "page-beranda/div-0/div-1/div-0/div-3/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Ekskul",
+      "text": "Ekskul"
+    },
+    {
+      "id": "static-1h4il59",
+      "key": "page-beranda/div-0/div-1/div-0/div-3/span-2/text-0",
+      "page": "Beranda",
+      "label": "span · Ekstrakurikuler",
+      "text": "Ekstrakurikuler"
+    },
+    {
+      "id": "static-1pw0y2b",
+      "key": "page-beranda/div-0/div-1/div-0/div-4/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Lembaga",
+      "text": "Lembaga"
+    },
+    {
+      "id": "static-aonlxw",
+      "key": "page-beranda/div-0/div-1/div-0/div-4/span-2/text-0",
+      "page": "Beranda",
+      "label": "span · Satuan Pendidikan",
+      "text": "Satuan Pendidikan"
+    },
+    {
+      "id": "static-1w55jhy",
+      "key": "page-beranda/div-1/div-0/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Satuan Pendidikan Kami",
+      "text": "Satuan Pendidikan Kami"
+    },
+    {
+      "id": "static-1uur514",
+      "key": "page-beranda/div-1/div-0/h2-0/text-0",
+      "page": "Beranda",
+      "label": "h2 · Lembaga di Bawah Naungan Yayasan",
+      "text": "Lembaga di Bawah Naungan Yayasan"
+    },
+    {
+      "id": "static-6hjg2m",
+      "key": "page-beranda/div-1/div-1/div-0/div-0/div-0/div-1/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Lembaga 1",
+      "text": "Lembaga 1"
+    },
+    {
+      "id": "static-bawysh",
+      "key": "page-beranda/div-1/div-1/div-0/div-0/div-0/div-1/h3-0/text-0",
+      "page": "Beranda",
+      "label": "h3 · RA Al-Husainy Maryam",
+      "text": "RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-38e7vu",
+      "key": "page-beranda/div-1/div-1/div-0/div-1/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil & Guru RA",
+      "text": "\n                Profil & Guru RA\n              "
+    },
+    {
+      "id": "static-1ocjlb3",
+      "key": "page-beranda/div-1/div-1/div-0/div-1/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PPDB RA",
+      "text": "\n                Daftar PPDB RA\n              "
+    },
+    {
+      "id": "static-mz1cyp",
+      "key": "page-beranda/div-1/div-1/div-1/div-0/div-0/div-1/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Lembaga 2",
+      "text": "Lembaga 2"
+    },
+    {
+      "id": "static-1tgrvwq",
+      "key": "page-beranda/div-1/div-1/div-1/div-0/div-0/div-1/h3-0/text-0",
+      "page": "Beranda",
+      "label": "h3 · MTs Al-Husainy Maryam",
+      "text": "MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-d0aog9",
+      "key": "page-beranda/div-1/div-1/div-1/div-1/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil & Guru MTs",
+      "text": "\n                Profil & Guru MTs\n              "
+    },
+    {
+      "id": "static-1gy2ulw",
+      "key": "page-beranda/div-1/div-1/div-1/div-1/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PPDB MTs",
+      "text": "\n                Daftar PPDB MTs\n              "
+    },
+    {
+      "id": "static-193o60c",
+      "key": "page-beranda/div-1/div-1/div-2/div-0/div-0/div-1/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Lembaga 3",
+      "text": "Lembaga 3"
+    },
+    {
+      "id": "static-1wzsgmb",
+      "key": "page-beranda/div-1/div-1/div-2/div-0/div-0/div-1/h3-0/text-0",
+      "page": "Beranda",
+      "label": "h3 · PAUD Ar-Rahman Melase",
+      "text": "PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-c0h1w1",
+      "key": "page-beranda/div-1/div-1/div-2/div-0/p-0/text-0",
+      "page": "Beranda",
+      "label": "p · Pendidikan anak usia dini yang mendukung tumbuh kembang sehat, cerdas, ceria, mandiri, dan berakhlak",
+      "text": "Pendidikan anak usia dini yang mendukung tumbuh kembang sehat, cerdas, ceria, mandiri, dan berakhlak Islami."
+    },
+    {
+      "id": "static-16r95ro",
+      "key": "page-beranda/div-1/div-1/div-2/div-1/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil & Program PAUD",
+      "text": "Profil & Program PAUD"
+    },
+    {
+      "id": "static-2tgzm1",
+      "key": "page-beranda/div-1/div-1/div-2/div-1/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar PAUD",
+      "text": "Daftar PAUD"
+    },
+    {
+      "id": "static-3txjjb",
+      "key": "page-beranda/div-1/div-1/div-3/div-0/div-0/div-1/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Lembaga 4",
+      "text": "Lembaga 4"
+    },
+    {
+      "id": "static-1gv040c",
+      "key": "page-beranda/div-1/div-1/div-3/div-0/div-0/div-1/h3-0/text-0",
+      "page": "Beranda",
+      "label": "h3 · TPQ Ar-Rahman Melase",
+      "text": "TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1jlwoiw",
+      "key": "page-beranda/div-1/div-1/div-3/div-0/p-0/text-0",
+      "page": "Beranda",
+      "label": "p · Taman Pendidikan Al-Qur'an untuk mendampingi anak mengenal, membaca, dan mencintai Al-Qur'an serta m",
+      "text": "Taman Pendidikan Al-Qur'an untuk mendampingi anak mengenal, membaca, dan mencintai Al-Qur'an serta membiasakan akhlak Islami."
+    },
+    {
+      "id": "static-1qzrkl7",
+      "key": "page-beranda/div-1/div-1/div-3/div-1/button-0/text-0",
+      "page": "Beranda",
+      "label": "button · Profil & Program TPQ",
+      "text": "Profil & Program TPQ"
+    },
+    {
+      "id": "static-ornfiu",
+      "key": "page-beranda/div-1/div-1/div-3/div-1/button-1/text-0",
+      "page": "Beranda",
+      "label": "button · Daftar TPQ",
+      "text": "Daftar TPQ"
+    },
+    {
+      "id": "static-4t0e41",
+      "key": "page-beranda/div-2/div-0/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · INFORMASI PPDB MADRASAH",
+      "text": " INFORMASI PPDB MADRASAH\n            "
+    },
+    {
+      "id": "static-invxnt",
+      "key": "page-beranda/div-2/div-0/div-1/button-0/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · Daftar Online Sekarang",
+      "text": "Daftar Online Sekarang"
+    },
+    {
+      "id": "static-1j45xau",
+      "key": "page-beranda/div-3/div-0/div-0/span-0/text-1",
+      "page": "Beranda",
+      "label": "span · VIRTUAL TOUR YAYASAN HUSAINI MARYAM",
+      "text": " VIRTUAL TOUR YAYASAN HUSAINI MARYAM\n            "
+    },
+    {
+      "id": "static-1xs2hyj",
+      "key": "page-beranda/div-3/div-0/div-0/h2-0/text-0",
+      "page": "Beranda",
+      "label": "h2 · Jelajahi Lingkungan Madrasah Secara Virtual",
+      "text": "\n              Jelajahi Lingkungan Yayasan Secara Virtual\n            "
+    },
+    {
+      "id": "static-1p3xspf",
+      "key": "page-beranda/div-3/div-0/div-0/p-0/text-0",
+      "page": "Beranda",
+      "label": "p · Lihat suasana Gerbang Utama Yayasan, Masjid & Pusat Tahfidz, serta lingkungan belajar RA, MTs, PAUD,",
+      "text": "\n              Lihat suasana Gerbang Utama Yayasan, Masjid & Pusat Tahfidz, serta lingkungan belajar RA, MTs, PAUD, dan TPQ dari layar perangkat Anda.\n            "
+    },
+    {
+      "id": "static-1e7tjbz",
+      "key": "page-beranda/div-3/div-0/div-0/div-0/button-0/text-1",
+      "page": "Beranda",
+      "label": "button · Mulai Virtual Tour Yayasan Husaini Maryam",
+      "text": " Mulai Virtual Tour Yayasan Husaini Maryam\n              "
+    },
+    {
+      "id": "static-6biln7",
+      "key": "page-beranda/div-3/div-0/div-1/div-0/span-0/text-0",
+      "page": "Beranda",
+      "label": "span · 6 Titik Lokasi Interaktif 360°",
+      "text": "6 Titik Lokasi Interaktif 360°"
+    },
+    {
+      "id": "static-ayncq6",
+      "key": "page-beranda/div-3/div-0/div-1/div-0/span-1/text-0",
+      "page": "Beranda",
+      "label": "span · Klik untuk masuk ke mode panorama interaktif",
+      "text": "Klik untuk masuk ke mode panorama interaktif"
+    },
+    {
+      "id": "static-10wzs8d",
+      "key": "attribute/page-beranda/div-0/div-0/div-1/div-1/div-1/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-13asjnk",
+      "key": "attribute/page-beranda/div-0/div-0/div-2/div-1/div-1/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-kfugur",
+      "key": "attribute/page-beranda/div-0/div-0/div-3/div-1/div-1/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1o3gi8e",
+      "key": "attribute/page-beranda/div-0/div-0/div-4/div-1/div-1/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-bm428w",
+      "key": "attribute/page-beranda/div-0/div-0/button-0/aria-label",
+      "page": "Beranda",
+      "label": "aria-label · button · Slide Sebelumnya",
+      "text": "Slide Sebelumnya"
+    },
+    {
+      "id": "static-1oxs0al",
+      "key": "attribute/page-beranda/div-0/div-0/button-1/aria-label",
+      "page": "Beranda",
+      "label": "aria-label · button · Slide Berikutnya",
+      "text": "Slide Berikutnya"
+    },
+    {
+      "id": "static-135ujhu",
+      "key": "attribute/page-beranda/div-1/div-1/div-0/div-0/div-0/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-mmp4yd",
+      "key": "attribute/page-beranda/div-1/div-1/div-1/div-0/div-0/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-axutcw",
+      "key": "attribute/page-beranda/div-1/div-1/div-2/div-0/div-0/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1fktw43",
+      "key": "attribute/page-beranda/div-1/div-1/div-3/div-0/div-0/div-0/img-0/alt",
+      "page": "Beranda",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1e8kqh5",
+      "key": "page-profil/div-0/div-0/h1-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h1 · Profil Yayasan Husainy Maryam",
+      "text": "Profil Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-j1nmvk",
+      "key": "page-profil/div-0/div-0/p-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "p · Melase, Kecamatan Batulayar, Kabupaten Lombok Barat — NTB",
+      "text": "Melase, Kecamatan Batulayar, Kabupaten Lombok Barat — NTB"
+    },
+    {
+      "id": "static-le50q",
+      "key": "page-profil/div-1/div-0/div-0/span-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "span · YAYASAN HUSAINY MARYAM",
+      "text": "YAYASAN HUSAINY MARYAM"
+    },
+    {
+      "id": "static-1lpjifz",
+      "key": "page-profil/div-1/div-0/div-0/span-1/text-0",
+      "page": "Profil Yayasan",
+      "label": "span · Melase • Batulayar • Lombok Barat",
+      "text": "Melase • Batulayar • Lombok Barat"
+    },
+    {
+      "id": "static-1gjiokn",
+      "key": "page-profil/div-1/div-0/div-1/h2-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h2 · Tentang Yayasan",
+      "text": "Tentang Yayasan"
+    },
+    {
+      "id": "static-1xgr5s2",
+      "key": "page-profil/div-1/div-0/div-1/div-0/div-0/h3-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h3 · Visi Yayasan",
+      "text": "Visi Yayasan"
+    },
+    {
+      "id": "static-1bh8zp5",
+      "key": "page-profil/div-1/div-0/div-1/div-0/div-1/h3-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h3 · Misi Yayasan",
+      "text": "Misi Yayasan"
+    },
+    {
+      "id": "static-nmx8az",
+      "key": "page-profil/div-1/div-0/div-1/section-0/h3-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h3 · Misi & Tujuan Tambahan",
+      "text": "Misi & Tujuan Tambahan"
+    },
+    {
+      "id": "static-13ubyja",
+      "key": "page-profil/div-1/div-1/h2-0/text-0",
+      "page": "Profil Yayasan",
+      "label": "h2 · Struktur Pengurus Yayasan Husainy Maryam",
+      "text": "Struktur Pengurus Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-1u45y4m",
+      "key": "attribute/page-profil/div-1/div-0/div-0/div-0/img-0/alt",
+      "page": "Profil Yayasan",
+      "label": "alt · img · Logo Yayasan Husainy Maryam",
+      "text": "Logo Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-1gi8uiq",
+      "key": "page-lembaga/div-0/div-0/h1-0/text-0",
+      "page": "Lembaga",
+      "label": "h1 · Lembaga Pendidikan Naungan Yayasan",
+      "text": "Lembaga Pendidikan Naungan Yayasan"
+    },
+    {
+      "id": "static-1qh310l",
+      "key": "page-lembaga/div-0/div-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Pilih satuan pendidikan di bawah ini untuk melihat informasi lengkap",
+      "text": "Pilih satuan pendidikan di bawah ini untuk melihat informasi lengkap"
+    },
+    {
+      "id": "static-12q7qdy",
+      "key": "page-lembaga/div-0/div-0/div-0/button-0/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Lembaga 1",
+      "text": "Lembaga 1"
+    },
+    {
+      "id": "static-5x7th7",
+      "key": "page-lembaga/div-0/div-0/div-0/button-0/div-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · RA Al-Husainy Maryam",
+      "text": "RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-157jbyp",
+      "key": "page-lembaga/div-0/div-0/div-0/button-1/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Lembaga 2",
+      "text": "Lembaga 2"
+    },
+    {
+      "id": "static-18ly730",
+      "key": "page-lembaga/div-0/div-0/div-0/button-1/div-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · MTs Al-Husainy Maryam",
+      "text": "MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-19hia58",
+      "key": "page-lembaga/div-0/div-0/div-0/button-2/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Lembaga 3",
+      "text": "Lembaga 3"
+    },
+    {
+      "id": "static-1633f0x",
+      "key": "page-lembaga/div-0/div-0/div-0/button-2/div-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · PAUD Ar-Rahman Melase",
+      "text": "PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-pjtjan",
+      "key": "page-lembaga/div-0/div-0/div-0/button-3/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Lembaga 4",
+      "text": "Lembaga 4"
+    },
+    {
+      "id": "static-1x7kzju",
+      "key": "page-lembaga/div-0/div-0/div-0/button-3/div-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · TPQ Ar-Rahman Melase",
+      "text": "TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-q7xk3h",
+      "key": "page-lembaga/div-1/div-0/div-0/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Profil RA",
+      "text": "Profil RA"
+    },
+    {
+      "id": "static-12hu21k",
+      "key": "page-lembaga/div-1/div-0/div-0/button-1/text-0",
+      "page": "Lembaga",
+      "label": "button · Daftar Guru",
+      "text": "Daftar Guru"
+    },
+    {
+      "id": "static-1lgfn7b",
+      "key": "page-lembaga/div-1/div-0/div-0/button-2/text-0",
+      "page": "Lembaga",
+      "label": "button · Program",
+      "text": "Program"
+    },
+    {
+      "id": "static-vjquhu",
+      "key": "page-lembaga/div-1/div-0/div-0/button-3/text-0",
+      "page": "Lembaga",
+      "label": "button · Visi & Misi",
+      "text": "Visi & Misi"
+    },
+    {
+      "id": "static-nvsiu9",
+      "key": "page-lembaga/div-1/div-0/div-0/button-4/text-0",
+      "page": "Lembaga",
+      "label": "button · Prestasi",
+      "text": "Prestasi"
+    },
+    {
+      "id": "static-db9d2k",
+      "key": "page-lembaga/div-1/div-0/div-0/button-5/text-0",
+      "page": "Lembaga",
+      "label": "button · Struktur Pengurus",
+      "text": "Struktur Pengurus"
+    },
+    {
+      "id": "static-9qquud",
+      "key": "page-lembaga/div-1/div-0/div-1/div-0/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Raudhatul Athfal (PAUD / TK Islam)",
+      "text": "Raudhatul Athfal (PAUD / TK Islam)"
+    },
+    {
+      "id": "static-18gsjj3",
+      "key": "page-lembaga/div-1/div-0/div-1/div-0/div-1/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Profil RA Al-Husainy Maryam",
+      "text": "Profil RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-f4addn",
+      "key": "page-lembaga/div-1/div-0/div-1/div-0/div-1/div-0/button-0/text-1",
+      "page": "Lembaga",
+      "label": "button · Daftar PPDB RA Sekarang",
+      "text": " Daftar PPDB RA Sekarang\n                  "
+    },
+    {
+      "id": "static-x6z5pd",
+      "key": "page-lembaga/div-1/div-0/div-2/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Daftar Guru RA Al-Husainy Maryam",
+      "text": "Daftar Guru RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1nwdjqx",
+      "key": "page-lembaga/div-1/div-0/div-2/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Pendidik ramah anak yang membimbing putra-putri Anda setiap hari.",
+      "text": "Pendidik ramah anak yang membimbing putra-putri Anda setiap hari."
+    },
+    {
+      "id": "static-9lf4m",
+      "key": "page-lembaga/div-1/div-0/div-3/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Program Unggulan RA Al-Husainy Maryam",
+      "text": "Program Unggulan RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-13lq873",
+      "key": "page-lembaga/div-1/div-0/div-3/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Kegiatan RA",
+      "text": "Kegiatan RA"
+    },
+    {
+      "id": "static-f9r93f",
+      "key": "page-lembaga/div-1/div-0/div-4/div-0/div-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Arah Pendidikan",
+      "text": "Arah Pendidikan"
+    },
+    {
+      "id": "static-10mgzer",
+      "key": "page-lembaga/div-1/div-0/div-4/div-0/div-0/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Visi & Misi RA Al-Husainy Maryam",
+      "text": "Visi & Misi RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-17gyiuq",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Visi",
+      "text": " Visi"
+    },
+    {
+      "id": "static-fui5v2",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · TERCIPTANYA PRIBADI YANG BERTAQWA, TERAMPIL. BERPRESTASI, DAN PEDULI LINGKUNGAN (TERPADU)",
+      "text": "Membentuk Anak Usia Dini yang Sehat, Cerdas, Ceria, Mandiri, dan Berakhlak Islami Sejak Dini."
+    },
+    {
+      "id": "static-ndocqu",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Misi",
+      "text": " Misi"
+    },
+    {
+      "id": "static-14854dj",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 01",
+      "text": "01"
+    },
+    {
+      "id": "static-an68gi",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-0/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menerapkan nilai-nilai Islam dan berakhlak mulia",
+      "text": "Menanamkan nilai-nilai keimanan, ketakwaan, dan akhlak mulia dalam kegiatan sehari-hari."
+    },
+    {
+      "id": "static-w4wutw",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 02",
+      "text": "02"
+    },
+    {
+      "id": "static-1r88qnd",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Membentuk peserta didik yang terampil",
+      "text": "Menyelenggarakan pembelajaran aktif dan menyenangkan sesuai tahap perkembangan anak."
+    },
+    {
+      "id": "static-zwlup1",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-2/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 03",
+      "text": "03"
+    },
+    {
+      "id": "static-zcpiqo",
+      "key": "page-lembaga/div-1/div-0/div-4/div-1/section-1/ol-0/li-2/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Mencetak peserta didik yang breprestasi dalam akademi maupun non akademi",
+      "text": "Mengembangkan kreativitas, kemandirian, dan kesiapan anak memasuki jenjang pendidikan dasar."
+    },
+    {
+      "id": "static-2tsc30",
+      "key": "page-lembaga/div-1/div-0/div-5/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Prestasi RA Al-Husainy Maryam",
+      "text": "Prestasi RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-7m2h3h",
+      "key": "page-lembaga/div-1/div-0/div-6/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Struktur Pengurus RA Al-Husainy Maryam",
+      "text": "Struktur Pengurus RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-s2g2i6",
+      "key": "page-lembaga/div-1/div-1/div-0/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Profil MTs",
+      "text": "Profil MTs"
+    },
+    {
+      "id": "static-nfbbf7",
+      "key": "page-lembaga/div-1/div-1/div-0/button-1/text-0",
+      "page": "Lembaga",
+      "label": "button · Daftar Guru",
+      "text": "Daftar Guru"
+    },
+    {
+      "id": "static-15sos50",
+      "key": "page-lembaga/div-1/div-1/div-0/button-2/text-0",
+      "page": "Lembaga",
+      "label": "button · Kurikulum",
+      "text": "Kurikulum"
+    },
+    {
+      "id": "static-1uwlzd",
+      "key": "page-lembaga/div-1/div-1/div-0/button-3/text-0",
+      "page": "Lembaga",
+      "label": "button · Ekstrakurikuler",
+      "text": "Ekstrakurikuler"
+    },
+    {
+      "id": "static-pkqsru",
+      "key": "page-lembaga/div-1/div-1/div-0/button-4/text-0",
+      "page": "Lembaga",
+      "label": "button · Prestasi",
+      "text": "Prestasi"
+    },
+    {
+      "id": "static-6eizq7",
+      "key": "page-lembaga/div-1/div-1/div-0/button-5/text-0",
+      "page": "Lembaga",
+      "label": "button · Visi & Misi",
+      "text": "Visi & Misi"
+    },
+    {
+      "id": "static-rz74rk",
+      "key": "page-lembaga/div-1/div-1/div-0/button-6/text-0",
+      "page": "Lembaga",
+      "label": "button · Struktur Pengurus",
+      "text": "Struktur Pengurus"
+    },
+    {
+      "id": "static-1m5vv0y",
+      "key": "page-lembaga/div-1/div-1/div-1/div-0/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Madrasah Tsanawiyah (Jenjang Kelas VII–IX)",
+      "text": "Madrasah Tsanawiyah (Jenjang Kelas VII–IX)"
+    },
+    {
+      "id": "static-vsyrn0",
+      "key": "page-lembaga/div-1/div-1/div-1/div-0/div-1/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Profil MTs Al-Husainy Maryam",
+      "text": "Profil MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-p7e7lo",
+      "key": "page-lembaga/div-1/div-1/div-1/div-0/div-1/div-0/button-0/text-1",
+      "page": "Lembaga",
+      "label": "button · Daftar PPDB MTs Sekarang",
+      "text": " Daftar PPDB MTs Sekarang\n                  "
+    },
+    {
+      "id": "static-1yuvujy",
+      "key": "page-lembaga/div-1/div-1/div-2/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Daftar Guru MTs Al-Husainy Maryam",
+      "text": "Daftar Guru MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-2js0p4",
+      "key": "page-lembaga/div-1/div-1/div-2/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Tenaga pendidik dan asatidz profesional pengampu mata pelajaran umum dan keagamaan.",
+      "text": "Tenaga pendidik dan asatidz profesional pengampu mata pelajaran umum dan keagamaan."
+    },
+    {
+      "id": "static-ku4ncp",
+      "key": "page-lembaga/div-1/div-1/div-3/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Struktur Pengurus MTs Al-Husainy Maryam",
+      "text": "Struktur Pengurus MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1qfy44x",
+      "key": "page-lembaga/div-1/div-1/div-3/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Susunan kepengurusan dan pembagian tugas MTs Al-Husainy Maryam.",
+      "text": "Susunan kepengurusan dan pembagian tugas MTs Al-Husainy Maryam."
+    },
+    {
+      "id": "static-16h4yas",
+      "key": "page-lembaga/div-1/div-1/div-4/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Kurikulum MTs Al-Husainy Maryam",
+      "text": "Kurikulum MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1kuw9lh",
+      "key": "page-lembaga/div-1/div-1/div-4/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Mata Pelajaran",
+      "text": "Mata Pelajaran"
+    },
+    {
+      "id": "static-az03af",
+      "key": "page-lembaga/div-1/div-1/div-5/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Kegiatan Ekstrakurikuler MTs",
+      "text": "Kegiatan Ekstrakurikuler MTs"
+    },
+    {
+      "id": "static-28lmsa",
+      "key": "page-lembaga/div-1/div-1/div-6/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Prestasi Siswa & Madrasah MTs",
+      "text": "Prestasi Siswa & Madrasah MTs"
+    },
+    {
+      "id": "static-12k1jqx",
+      "key": "page-lembaga/div-1/div-1/div-7/div-0/div-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Arah Pendidikan",
+      "text": "Arah Pendidikan"
+    },
+    {
+      "id": "static-qv9spt",
+      "key": "page-lembaga/div-1/div-1/div-7/div-0/div-0/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Visi & Misi MTs Al-Husainy Maryam",
+      "text": "Visi & Misi MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-emzikw",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Visi",
+      "text": " Visi"
+    },
+    {
+      "id": "static-1buytuo",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Terbentuknya insan yang bertaqwa,berilmu,beraklakul karimah, dan bermutu",
+      "text": "Terwujudnya generasi Islami yang berakhlak mulia, berilmu, mandiri, disiplin, dan berprestasi."
+    },
+    {
+      "id": "static-4l45gw",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Misi",
+      "text": " Misi"
+    },
+    {
+      "id": "static-u5vlvd",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 01",
+      "text": "01"
+    },
+    {
+      "id": "static-1e3ktd0",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-0/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menanamkan nilai - nilai keimanan dan ketaqwaan kepada Allah SWT.",
+      "text": "Menyelenggarakan pembelajaran agama dan umum yang berkualitas serta seimbang."
+    },
+    {
+      "id": "static-11th1di",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 02",
+      "text": "02"
+    },
+    {
+      "id": "static-5cgkij",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Mmenyelegrarakan proses pembelajaran yang aktif, kreatif, dan menyenangkan",
+      "text": "Membiasakan membaca dan menghafal Al-Qur'an serta beribadah dengan tertib."
+    },
+    {
+      "id": "static-9o4wjv",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-2/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 03",
+      "text": "03"
+    },
+    {
+      "id": "static-1cosopy",
+      "key": "page-lembaga/div-1/div-1/div-7/div-1/section-1/ol-0/li-2/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menumbuhkan Akhklak yang mulia ( Berahklakul Karimah )",
+      "text": "Mengembangkan potensi, literasi, kedisiplinan, dan kepedulian sosial peserta didik."
+    },
+    {
+      "id": "static-1e6fvx3",
+      "key": "page-lembaga/div-1/div-2/div-0/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Profil PAUD",
+      "text": "Profil PAUD"
+    },
+    {
+      "id": "static-om4nlu",
+      "key": "page-lembaga/div-1/div-2/div-0/button-1/text-0",
+      "page": "Lembaga",
+      "label": "button · Daftar Guru",
+      "text": "Daftar Guru"
+    },
+    {
+      "id": "static-1un6c2l",
+      "key": "page-lembaga/div-1/div-2/div-0/button-2/text-0",
+      "page": "Lembaga",
+      "label": "button · Program",
+      "text": "Program"
+    },
+    {
+      "id": "static-101gqyg",
+      "key": "page-lembaga/div-1/div-2/div-0/button-3/text-0",
+      "page": "Lembaga",
+      "label": "button · Kegiatan",
+      "text": "Kegiatan"
+    },
+    {
+      "id": "static-qinhgr",
+      "key": "page-lembaga/div-1/div-2/div-0/button-4/text-0",
+      "page": "Lembaga",
+      "label": "button · Visi & Misi",
+      "text": "Visi & Misi"
+    },
+    {
+      "id": "static-68v56u",
+      "key": "page-lembaga/div-1/div-2/div-0/button-5/text-0",
+      "page": "Lembaga",
+      "label": "button · Prestasi",
+      "text": "Prestasi"
+    },
+    {
+      "id": "static-h7w5q9",
+      "key": "page-lembaga/div-1/div-2/div-0/button-6/text-0",
+      "page": "Lembaga",
+      "label": "button · Struktur Pengurus",
+      "text": "Struktur Pengurus"
+    },
+    {
+      "id": "static-1cwuewj",
+      "key": "page-lembaga/div-1/div-2/div-1/div-0/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Pendidikan Anak Usia Dini",
+      "text": "Pendidikan Anak Usia Dini"
+    },
+    {
+      "id": "static-15d148x",
+      "key": "page-lembaga/div-1/div-2/div-1/div-0/div-1/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · PAUD Ar-Rahman Melase",
+      "text": "PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-11021df",
+      "key": "page-lembaga/div-1/div-2/div-1/div-0/div-1/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Tanyakan Pendaftaran PAUD",
+      "text": " Tanyakan Pendaftaran PAUD"
+    },
+    {
+      "id": "static-11frp0v",
+      "key": "page-lembaga/div-1/div-2/div-2/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Daftar Guru PAUD Ar-Rahman Melase",
+      "text": "Daftar Guru PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-kiztdr",
+      "key": "page-lembaga/div-1/div-2/div-2/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Pendidik yang mendampingi kegiatan belajar dan tumbuh kembang anak.",
+      "text": "Pendidik yang mendampingi kegiatan belajar dan tumbuh kembang anak."
+    },
+    {
+      "id": "static-yvqk5o",
+      "key": "page-lembaga/div-1/div-2/div-3/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Program PAUD Ar-Rahman Melase",
+      "text": "Program PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-qa998h",
+      "key": "page-lembaga/div-1/div-2/div-4/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Kegiatan Pembelajaran PAUD",
+      "text": "Kegiatan Pembelajaran PAUD"
+    },
+    {
+      "id": "static-1q12rw6",
+      "key": "page-lembaga/div-1/div-2/div-5/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Prestasi PAUD Ar-Rahman",
+      "text": "Prestasi PAUD Ar-Rahman"
+    },
+    {
+      "id": "static-3gf8pz",
+      "key": "page-lembaga/div-1/div-2/div-6/div-0/div-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Arah Pendidikan",
+      "text": "Arah Pendidikan"
+    },
+    {
+      "id": "static-i6sffb",
+      "key": "page-lembaga/div-1/div-2/div-6/div-0/div-0/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Visi & Misi PAUD Ar-Rahman Melase",
+      "text": "Visi & Misi PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-ox6zi",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Visi",
+      "text": " Visi"
+    },
+    {
+      "id": "static-1oc5hm",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · BERIMAN,BERAHKLAQUL KARIMAH,MANDIRI,TRAMPIL DAN BERPERESTASI",
+      "text": "Mendampingi anak tumbuh sehat, cerdas, ceria, mandiri, dan berakhlak Islami sejak dini."
+    },
+    {
+      "id": "static-usi1re",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Misi",
+      "text": " Misi"
+    },
+    {
+      "id": "static-68ym2j",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 01",
+      "text": "01"
+    },
+    {
+      "id": "static-1fbx8ye",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-0/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menumbuhkembangkan sikap berbakti dan taat kepada tuhan yang maha esa",
+      "text": "Menanamkan keimanan, doa harian, dan kebiasaan berakhlak baik melalui teladan."
+    },
+    {
+      "id": "static-q7rl60",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 02",
+      "text": "02"
+    },
+    {
+      "id": "static-emhslp",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Mengembangkan wawasan IPTEK yang religius",
+      "text": "Menghadirkan kegiatan belajar sambil bermain yang aman, aktif, dan sesuai tahap perkembangan."
+    },
+    {
+      "id": "static-3jh99l",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-2/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 03",
+      "text": "03"
+    },
+    {
+      "id": "static-1w3ghn8",
+      "key": "page-lembaga/div-1/div-2/div-6/div-1/section-1/ol-0/li-2/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menanamkan semangat nasionalisme dan partiotisme",
+      "text": "Mengembangkan kreativitas, kemandirian, kemampuan berkomunikasi, dan kerja sama anak."
+    },
+    {
+      "id": "static-lrx84g",
+      "key": "page-lembaga/div-1/div-2/div-7/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Struktur Pengurus PAUD Ar-Rahman Melase",
+      "text": "Struktur Pengurus PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1xy1ppc",
+      "key": "page-lembaga/div-1/div-3/div-0/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Profil TPQ",
+      "text": "Profil TPQ"
+    },
+    {
+      "id": "static-12v1dyd",
+      "key": "page-lembaga/div-1/div-3/div-0/button-1/text-0",
+      "page": "Lembaga",
+      "label": "button · Daftar Guru",
+      "text": "Daftar Guru"
+    },
+    {
+      "id": "static-1vjldpm",
+      "key": "page-lembaga/div-1/div-3/div-0/button-2/text-0",
+      "page": "Lembaga",
+      "label": "button · Program Al-Qur'an",
+      "text": "Program Al-Qur'an"
+    },
+    {
+      "id": "static-1cddknz",
+      "key": "page-lembaga/div-1/div-3/div-0/button-3/text-0",
+      "page": "Lembaga",
+      "label": "button · Kegiatan",
+      "text": "Kegiatan"
+    },
+    {
+      "id": "static-cqfb3o",
+      "key": "page-lembaga/div-1/div-3/div-0/button-4/text-0",
+      "page": "Lembaga",
+      "label": "button · Visi & Misi",
+      "text": "Visi & Misi"
+    },
+    {
+      "id": "static-17tr6x5",
+      "key": "page-lembaga/div-1/div-3/div-0/button-5/text-0",
+      "page": "Lembaga",
+      "label": "button · Prestasi",
+      "text": "Prestasi"
+    },
+    {
+      "id": "static-1y1anfy",
+      "key": "page-lembaga/div-1/div-3/div-0/button-6/text-0",
+      "page": "Lembaga",
+      "label": "button · Struktur Pengurus",
+      "text": "Struktur Pengurus"
+    },
+    {
+      "id": "static-1658rmw",
+      "key": "page-lembaga/div-1/div-3/div-1/div-0/div-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Taman Pendidikan Al-Qur'an",
+      "text": "Taman Pendidikan Al-Qur'an"
+    },
+    {
+      "id": "static-1er86ce",
+      "key": "page-lembaga/div-1/div-3/div-1/div-0/div-1/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · TPQ Ar-Rahman Melase",
+      "text": "TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1jofvno",
+      "key": "page-lembaga/div-1/div-3/div-1/div-0/div-1/button-0/text-0",
+      "page": "Lembaga",
+      "label": "button · Tanyakan Pendaftaran TPQ",
+      "text": " Tanyakan Pendaftaran TPQ"
+    },
+    {
+      "id": "static-2re3n0",
+      "key": "page-lembaga/div-1/div-3/div-2/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Daftar Guru TPQ Ar-Rahman Melase",
+      "text": "Daftar Guru TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1b22idq",
+      "key": "page-lembaga/div-1/div-3/div-2/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Pengajar yang membimbing pembelajaran Al-Qur'an dan pembiasaan ibadah.",
+      "text": "Pengajar yang membimbing pembelajaran Al-Qur'an dan pembiasaan ibadah."
+    },
+    {
+      "id": "static-1ro8p1r",
+      "key": "page-lembaga/div-1/div-3/div-3/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Program TPQ Ar-Rahman Melase",
+      "text": "Program TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-2vq6xi",
+      "key": "page-lembaga/div-1/div-3/div-4/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Kegiatan Pembelajaran TPQ",
+      "text": "Kegiatan Pembelajaran TPQ"
+    },
+    {
+      "id": "static-kum7a9",
+      "key": "page-lembaga/div-1/div-3/div-5/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Prestasi TPQ Ar-Rahman",
+      "text": "Prestasi TPQ Ar-Rahman"
+    },
+    {
+      "id": "static-11r7sce",
+      "key": "page-lembaga/div-1/div-3/div-6/div-0/div-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Arah Pendidikan",
+      "text": "Arah Pendidikan"
+    },
+    {
+      "id": "static-9v0kxo",
+      "key": "page-lembaga/div-1/div-3/div-6/div-0/div-0/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Visi & Misi TPQ Ar-Rahman Melase",
+      "text": "Visi & Misi TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-rodtg1",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · Visi",
+      "text": " Visi"
+    },
+    {
+      "id": "static-1a4nr5n",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-0/p-0/text-0",
+      "page": "Lembaga",
+      "label": "p · Terbentuknya generasi yang mencintai Al-Qur'an, berakhlak Islami, dan terbiasa beribadah.",
+      "text": "Terbentuknya generasi yang mencintai Al-Qur'an, berakhlak Islami, dan terbiasa beribadah."
+    },
+    {
+      "id": "static-1rx5axd",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/h3-0/text-0",
+      "page": "Lembaga",
+      "label": "h3 · Misi",
+      "text": " Misi"
+    },
+    {
+      "id": "static-17ldl4s",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-0/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 01",
+      "text": "01"
+    },
+    {
+      "id": "static-girui9",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-0/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Membimbing peserta didik mengenal huruf hijaiyah dan belajar membaca Al-Qur'an secara bertahap.",
+      "text": "Membimbing peserta didik mengenal huruf hijaiyah dan belajar membaca Al-Qur'an secara bertahap."
+    },
+    {
+      "id": "static-1j4n2nj",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-1/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 02",
+      "text": "02"
+    },
+    {
+      "id": "static-3wkny2",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-1/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Membiasakan hafalan surat pendek, doa harian, dan praktik ibadah dasar.",
+      "text": "Membiasakan hafalan surat pendek, doa harian, dan praktik ibadah dasar."
+    },
+    {
+      "id": "static-uh0a7e",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-2/span-0/text-0",
+      "page": "Lembaga",
+      "label": "span · 03",
+      "text": "03"
+    },
+    {
+      "id": "static-bash5r",
+      "key": "page-lembaga/div-1/div-3/div-6/div-1/section-1/ol-0/li-2/span-1/text-0",
+      "page": "Lembaga",
+      "label": "span · Menumbuhkan adab belajar, akhlak terpuji, dan kecintaan untuk mempelajari Al-Qur'an.",
+      "text": "Menumbuhkan adab belajar, akhlak terpuji, dan kecintaan untuk mempelajari Al-Qur'an."
+    },
+    {
+      "id": "static-7k34cj",
+      "key": "page-lembaga/div-1/div-3/div-7/h2-0/text-0",
+      "page": "Lembaga",
+      "label": "h2 · Struktur Pengurus TPQ Ar-Rahman Melase",
+      "text": "Struktur Pengurus TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-p2qp08",
+      "key": "attribute/page-lembaga/div-0/div-0/div-0/button-0/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1a3aryb",
+      "key": "attribute/page-lembaga/div-0/div-0/div-0/button-1/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-l7qx2a",
+      "key": "attribute/page-lembaga/div-0/div-0/div-0/button-2/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1v8fuql",
+      "key": "attribute/page-lembaga/div-0/div-0/div-0/button-3/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-t2iaml",
+      "key": "attribute/page-lembaga/div-1/div-0/div-1/div-0/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1x4f8dm",
+      "key": "attribute/page-lembaga/div-1/div-1/div-1/div-0/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-qhv8w3",
+      "key": "attribute/page-lembaga/div-1/div-2/div-1/div-0/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1wk3jwg",
+      "key": "attribute/page-lembaga/div-1/div-3/div-1/div-0/div-0/img-0/alt",
+      "page": "Lembaga",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-18b22yt",
+      "key": "page-virtual/div-0/div-0/div-0/span-0/text-1",
+      "page": "Virtual Tour",
+      "label": "span · Virtual Tour YAYASAN HUSAINI MARYAM",
+      "text": " Virtual Tour Yayasan Husaini Maryam\n            "
+    },
+    {
+      "id": "static-t86899",
+      "key": "page-virtual/div-0/div-0/div-1/button-0/span-0/text-0",
+      "page": "Virtual Tour",
+      "label": "span · Putar Otomatis: ON",
+      "text": "Putar Otomatis: ON"
+    },
+    {
+      "id": "static-1htkzpj",
+      "key": "page-virtual/div-1/div-0/div-1/div-0/span-0/text-0",
+      "page": "Virtual Tour",
+      "label": "span · Info Fasilitas",
+      "text": "Info Fasilitas"
+    },
+    {
+      "id": "static-22arkz",
+      "key": "page-virtual/div-1/div-0/div-2/button-0/span-0/text-0",
+      "page": "Virtual Tour",
+      "label": "span · Jeda",
+      "text": "Jeda"
+    },
+    {
+      "id": "static-1sc00hk",
+      "key": "page-virtual/div-1/div-1/h3-0/text-0",
+      "page": "Virtual Tour",
+      "label": "h3 · Pilih Titik Lokasi Madrasah (6 Area):",
+      "text": "Pilih Titik Lokasi Madrasah (6 Area):"
+    },
+    {
+      "id": "static-4siw7m",
+      "key": "attribute/page-virtual/div-1/div-0/div-2/button-0/title",
+      "page": "Virtual Tour",
+      "label": "title · button · Jeda atau lanjutkan putaran",
+      "text": "Jeda atau lanjutkan putaran"
+    },
+    {
+      "id": "static-t3q7rc",
+      "key": "page-berita/div-0/div-0/h1-0/text-0",
+      "page": "Berita & Galeri",
+      "label": "h1 · Berita & Galeri Kegiatan",
+      "text": "Berita & Galeri Kegiatan"
+    },
+    {
+      "id": "static-1muvre7",
+      "key": "page-berita/div-0/div-0/p-0/text-0",
+      "page": "Berita & Galeri",
+      "label": "p · Dokumentasi kegiatan Yayasan Husainy Maryam serta RA, MTs, PAUD, dan TPQ di bawah naungannya",
+      "text": "Dokumentasi kegiatan Yayasan Husainy Maryam serta RA, MTs, PAUD, dan TPQ di bawah naungannya"
+    },
+    {
+      "id": "static-ddgxbb",
+      "key": "page-berita/div-1/div-0/div-0/button-0/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · Semua",
+      "text": "\n              Semua\n            "
+    },
+    {
+      "id": "static-ppn5w2",
+      "key": "page-berita/div-1/div-0/div-0/button-1/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · Yayasan",
+      "text": "\n              Yayasan\n            "
+    },
+    {
+      "id": "static-1o6shnx",
+      "key": "page-berita/div-1/div-0/div-0/button-2/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · RA",
+      "text": "\n              RA\n            "
+    },
+    {
+      "id": "static-10681jc",
+      "key": "page-berita/div-1/div-0/div-0/button-3/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · MTs",
+      "text": "\n              MTs\n            "
+    },
+    {
+      "id": "static-1rh4oxn",
+      "key": "page-berita/div-1/div-0/div-0/button-4/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · PAUD",
+      "text": "\n              PAUD\n            "
+    },
+    {
+      "id": "static-11iz9ue",
+      "key": "page-berita/div-1/div-0/div-0/button-5/text-0",
+      "page": "Berita & Galeri",
+      "label": "button · TPQ",
+      "text": "\n              TPQ\n            "
+    },
+    {
+      "id": "static-19vy1vu",
+      "key": "page-berita/div-1/div-0/span-0/text-0",
+      "page": "Berita & Galeri",
+      "label": "span · Menampilkan semua (4 item)",
+      "text": "Menampilkan semua (3 item)"
+    },
+    {
+      "id": "static-11cbagw",
+      "key": "page-ppdb/div-1/div-0/div-0/div-1/span-0/text-0",
+      "page": "PPDB",
+      "label": "span · Formulir PPDB Online",
+      "text": "Formulir PPDB Online"
+    },
+    {
+      "id": "static-g3izjq",
+      "key": "page-ppdb/div-1/div-0/div-0/div-1/h2-0/text-0",
+      "page": "PPDB",
+      "label": "h2 · RA Al-Husainy Maryam",
+      "text": "RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1kj1hhs",
+      "key": "page-ppdb/div-1/div-0/div-0/div-1/p-0/text-0",
+      "page": "PPDB",
+      "label": "p · Setelah diklik kirim, data formulir langsung diteruskan ke WhatsApp Panitia (",
+      "text": "Setelah diklik kirim, data formulir langsung diteruskan ke WhatsApp Panitia ("
+    },
+    {
+      "id": "static-1kt136r",
+      "key": "page-ppdb/div-1/div-0/div-0/div-1/p-0/text-1",
+      "page": "PPDB",
+      "label": "p · )",
+      "text": ")"
+    },
+    {
+      "id": "static-fdwtbq",
+      "key": "page-ppdb/div-1/div-0/form-0/div-0/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Pilih Lembaga Pendaftaran",
+      "text": "Pilih Lembaga Pendaftaran"
+    },
+    {
+      "id": "static-1dul5q1",
+      "key": "page-ppdb/div-1/div-0/form-0/div-0/select-0/option-0/text-0",
+      "page": "PPDB",
+      "label": "option · 1. RA Al-Husainy Maryam (Raudhatul Athfal / TK Islam)",
+      "text": "1. RA Al-Husainy Maryam (Raudhatul Athfal / TK Islam)"
+    },
+    {
+      "id": "static-12wuyqs",
+      "key": "page-ppdb/div-1/div-0/form-0/div-0/select-0/option-1/text-0",
+      "page": "PPDB",
+      "label": "option · 2. MTs Al-Husainy Maryam (Madrasah Tsanawiyah / SMP Islam)",
+      "text": "2. MTs Al-Husainy Maryam (Madrasah Tsanawiyah / SMP Islam)"
+    },
+    {
+      "id": "static-7q4sj",
+      "key": "page-ppdb/div-1/div-0/form-0/div-0/select-0/option-2/text-0",
+      "page": "PPDB",
+      "label": "option · 3. PAUD Ar-Rahman Melase (Pendidikan Anak Usia Dini)",
+      "text": "3. PAUD Ar-Rahman Melase (Pendidikan Anak Usia Dini)"
+    },
+    {
+      "id": "static-1iy1yu6",
+      "key": "page-ppdb/div-1/div-0/form-0/div-0/select-0/option-3/text-0",
+      "page": "PPDB",
+      "label": "option · 4. TPQ Ar-Rahman Melase (Taman Pendidikan Al-Qur'an)",
+      "text": "4. TPQ Ar-Rahman Melase (Taman Pendidikan Al-Qur'an)"
+    },
+    {
+      "id": "static-1l70o00",
+      "key": "page-ppdb/div-1/div-0/form-0/div-1/h3-0/text-0",
+      "page": "PPDB",
+      "label": "h3 · Data calon peserta didik",
+      "text": "Data calon peserta didik"
+    },
+    {
+      "id": "static-rcyct5",
+      "key": "page-ppdb/div-1/div-0/form-0/div-1/p-0/text-0",
+      "page": "PPDB",
+      "label": "p · Isi nama dan data kelahiran sesuai dokumen identitas.",
+      "text": "Isi nama dan data kelahiran sesuai dokumen identitas."
+    },
+    {
+      "id": "static-6o9r9z",
+      "key": "page-ppdb/div-1/div-0/form-0/div-2/div-0/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Nama Lengkap Calon Siswa",
+      "text": "Nama Lengkap Calon Siswa"
+    },
+    {
+      "id": "static-dpy7we",
+      "key": "page-ppdb/div-1/div-0/form-0/div-2/div-1/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Jenis Kelamin",
+      "text": "Jenis Kelamin"
+    },
+    {
+      "id": "static-1jqjsq9",
+      "key": "page-ppdb/div-1/div-0/form-0/div-2/div-1/select-0/option-0/text-0",
+      "page": "PPDB",
+      "label": "option · Laki-laki",
+      "text": "Laki-laki"
+    },
+    {
+      "id": "static-bs1hdo",
+      "key": "page-ppdb/div-1/div-0/form-0/div-2/div-1/select-0/option-1/text-0",
+      "page": "PPDB",
+      "label": "option · Perempuan",
+      "text": "Perempuan"
+    },
+    {
+      "id": "static-1kd0uym",
+      "key": "page-ppdb/div-1/div-0/form-0/div-3/div-0/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Tempat, Tanggal Lahir",
+      "text": "Tempat, Tanggal Lahir"
+    },
+    {
+      "id": "static-1sf217b",
+      "key": "page-ppdb/div-1/div-0/form-0/div-3/div-1/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Asal Sekolah Sebelumnya",
+      "text": "Asal Sekolah Sebelumnya"
+    },
+    {
+      "id": "static-1cg4p6j",
+      "key": "page-ppdb/div-1/div-0/form-0/div-4/h3-0/text-0",
+      "page": "PPDB",
+      "label": "h3 · Data orang tua / wali",
+      "text": "Data orang tua / wali"
+    },
+    {
+      "id": "static-dxb09w",
+      "key": "page-ppdb/div-1/div-0/form-0/div-4/p-0/text-0",
+      "page": "PPDB",
+      "label": "p · Pastikan nomor WhatsApp yang dicantumkan aktif untuk dihubungi panitia.",
+      "text": "Pastikan nomor WhatsApp yang dicantumkan aktif untuk dihubungi panitia."
+    },
+    {
+      "id": "static-1klwdng",
+      "key": "page-ppdb/div-1/div-0/form-0/div-5/div-0/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Nama Orang Tua / Wali",
+      "text": "Nama Orang Tua / Wali"
+    },
+    {
+      "id": "static-mvspat",
+      "key": "page-ppdb/div-1/div-0/form-0/div-5/div-1/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Nomor HP / WhatsApp Wali",
+      "text": "Nomor HP / WhatsApp Wali"
+    },
+    {
+      "id": "static-zqffg8",
+      "key": "page-ppdb/div-1/div-0/form-0/div-6/label-0/text-0",
+      "page": "PPDB",
+      "label": "label · Alamat Lengkap",
+      "text": "Alamat Lengkap"
+    },
+    {
+      "id": "static-1qtoiwx",
+      "key": "page-ppdb/div-1/div-0/form-0/button-0/span-0/text-0",
+      "page": "PPDB",
+      "label": "span · Kirim Formulir & Lanjut ke WhatsApp (083112282090)",
+      "text": "Kirim Formulir & Lanjut ke WhatsApp (083112282090)"
+    },
+    {
+      "id": "static-mddtly",
+      "key": "attribute/page-ppdb/div-1/div-0/div-0/div-0/img-0/alt",
+      "page": "PPDB",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1dea0ah",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-2/div-0/input-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · input · Nama lengkap sesuai akta",
+      "text": "Nama lengkap sesuai akta"
+    },
+    {
+      "id": "static-ilmipq",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-3/div-0/input-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · input · Contoh: Lombok Barat, 10 Mei 2014",
+      "text": "Contoh: Lombok Barat, 10 Mei 2014"
+    },
+    {
+      "id": "static-1hzeyip",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-3/div-1/input-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · input · Contoh: SDN 1 Batulayar / Belum Sekolah",
+      "text": "Contoh: SDN 1 Batulayar / Belum Sekolah"
+    },
+    {
+      "id": "static-6y3y3c",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-5/div-0/input-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · input · Nama Ayah / Ibu / Wali",
+      "text": "Nama Ayah / Ibu / Wali"
+    },
+    {
+      "id": "static-qj4e2j",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-5/div-1/input-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · input · 08xxxxxxxxxx",
+      "text": "08xxxxxxxxxx"
+    },
+    {
+      "id": "static-1clefvk",
+      "key": "attribute/page-ppdb/div-1/div-0/form-0/div-6/textarea-0/placeholder",
+      "page": "PPDB",
+      "label": "placeholder · textarea · Dusun, Desa, Kecamatan, Kabupaten...",
+      "text": "Dusun, Desa, Kecamatan, Kabupaten..."
+    },
+    {
+      "id": "static-18lfsjj",
+      "key": "page-kontak/div-0/div-0/h1-0/text-0",
+      "page": "Kontak",
+      "label": "h1 · Kontak & Lokasi Madrasah",
+      "text": "Kontak & Lokasi Madrasah"
+    },
+    {
+      "id": "static-155fjqq",
+      "key": "page-kontak/div-0/div-0/p-0/text-0",
+      "page": "Kontak",
+      "label": "p · Hubungi Yayasan Husainy Maryam serta RA, MTs, PAUD, dan TPQ di bawah naungannya",
+      "text": "Hubungi Yayasan Husainy Maryam serta RA, MTs, PAUD, dan TPQ di bawah naungannya"
+    },
+    {
+      "id": "static-1whyooc",
+      "key": "page-kontak/div-1/div-0/div-0/div-0/div-1/h3-0/text-0",
+      "page": "Kontak",
+      "label": "h3 · Alamat",
+      "text": "Alamat"
+    },
+    {
+      "id": "static-1lurm3v",
+      "key": "page-kontak/div-1/div-0/div-0/div-1/div-1/h3-0/text-0",
+      "page": "Kontak",
+      "label": "h3 · WhatsApp",
+      "text": "WhatsApp"
+    },
+    {
+      "id": "static-bnndkk",
+      "key": "page-kontak/div-1/div-0/div-0/div-1/div-1/p-0/text-0",
+      "page": "Kontak",
+      "label": "p · (Admin Sekolah & PPDB)",
+      "text": " (Admin Sekolah & PPDB)"
+    },
+    {
+      "id": "static-1yliq9u",
+      "key": "page-kontak/div-1/div-0/div-0/div-1/div-1/a-0/text-1",
+      "page": "Kontak",
+      "label": "a · Chat WhatsApp Sekarang",
+      "text": " Chat WhatsApp Sekarang\n                "
+    },
+    {
+      "id": "static-32dz02",
+      "key": "page-kontak/div-1/div-0/div-0/div-2/div-1/h3-0/text-0",
+      "page": "Kontak",
+      "label": "h3 · Email",
+      "text": "Email"
+    },
+    {
+      "id": "static-13jam2y",
+      "key": "page-kontak/div-1/div-0/div-0/div-2/div-1/a-0/text-0",
+      "page": "Kontak",
+      "label": "a · Kirim Email →",
+      "text": "\n                  Kirim Email →\n                "
+    },
+    {
+      "id": "static-190sdk4",
+      "key": "page-kontak/div-1/div-0/div-1/div-0/div-0/h3-0/text-0",
+      "page": "Kontak",
+      "label": "h3 · Peta Lokasi",
+      "text": "Peta Lokasi"
+    },
+    {
+      "id": "static-g3et2d",
+      "key": "page-kontak/div-1/div-0/div-1/div-0/div-0/p-0/text-0",
+      "page": "Kontak",
+      "label": "p · Melase, Kec. Batulayar, Kab. Lombok Barat",
+      "text": "Melase, Kec. Batulayar, Kab. Lombok Barat"
+    },
+    {
+      "id": "static-11zdp7r",
+      "key": "page-kontak/div-1/div-0/div-1/div-0/a-0/text-0",
+      "page": "Kontak",
+      "label": "a · Buka di Google Maps",
+      "text": "\n                Buka di Google Maps "
+    },
+    {
+      "id": "static-14p15aj",
+      "key": "attribute/page-kontak/div-1/div-0/div-0/div-1/div-1/a-0/href",
+      "page": "Kontak",
+      "label": "href · a · https://wa.me/6283112282090",
+      "text": "https://wa.me/6283112282090"
+    },
+    {
+      "id": "static-1rdo6ok",
+      "key": "attribute/page-kontak/div-1/div-0/div-0/div-2/div-1/a-0/href",
+      "page": "Kontak",
+      "label": "href · a · mailto:info@husainymaryam.sch.id",
+      "text": "mailto:info@husainymaryam.sch.id"
+    },
+    {
+      "id": "static-1pgt9ad",
+      "key": "attribute/page-kontak/div-1/div-0/div-1/div-0/a-0/href",
+      "page": "Kontak",
+      "label": "href · a · https://maps.google.com/?q=Dusun%20Melase%2C%20Desa%20Batulayar%2C%20Kecamatan%20Batulayar%2C%20Kabu",
+      "text": "https://maps.google.com/?q=Dusun%20Melase%2C%20Desa%20Batulayar%2C%20Kecamatan%20Batulayar%2C%20Kabupaten%20Lombok%20Barat%2C%20Nusa%20Tenggara%20Barat%20(NTB)."
+    },
+    {
+      "id": "static-1kxbfui",
+      "key": "attribute/page-kontak/div-1/div-0/div-1/div-1/iframe-0/title",
+      "page": "Kontak",
+      "label": "title · iframe · Peta Lokasi Yayasan Husainy Maryam Melase Batulayar Lombok Barat",
+      "text": "Peta Lokasi Yayasan Husainy Maryam Melase Batulayar Lombok Barat"
+    },
+    {
+      "id": "static-1wljz7p",
+      "key": "site-header/div-0/div-0/button-0/div-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · YAYASAN HUSAINY MARYAM",
+      "text": "\n              YAYASAN HUSAINY MARYAM\n            "
+    },
+    {
+      "id": "static-8uvmyo",
+      "key": "site-header/div-0/div-0/button-0/div-1/span-1/text-0",
+      "page": "Header",
+      "label": "span · RA & MTs • PAUD & TPQ Ar-Rahman",
+      "text": "\n              RA & MTs • PAUD & TPQ Ar-Rahman\n            "
+    },
+    {
+      "id": "static-1azw03j",
+      "key": "site-header/div-0/div-0/button-0/div-1/span-2/text-0",
+      "page": "Header",
+      "label": "span · Melase • Batulayar • Lombok Barat",
+      "text": "\n              Melase • Batulayar • Lombok Barat\n            "
+    },
+    {
+      "id": "static-x9r8v0",
+      "key": "site-header/div-0/div-0/nav-0/button-0/text-0",
+      "page": "Header",
+      "label": "button · Beranda",
+      "text": "\n            Beranda\n          "
+    },
+    {
+      "id": "static-1x9js0h",
+      "key": "site-header/div-0/div-0/nav-0/button-1/text-0",
+      "page": "Header",
+      "label": "button · Profil Yayasan",
+      "text": "\n            Profil Yayasan\n          "
+    },
+    {
+      "id": "static-1uctlbh",
+      "key": "site-header/div-0/div-0/nav-0/div-0/button-0/span-0/text-0",
+      "page": "Header",
+      "label": "span · Lembaga",
+      "text": "Lembaga"
+    },
+    {
+      "id": "static-ptt39v",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-0/div-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · 1. RA Al-Husainy Maryam",
+      "text": "1. RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1dtvs32",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-0/div-1/span-1/text-0",
+      "page": "Header",
+      "label": "span · Profil, Guru, Program, Visi Misi, Struktur",
+      "text": "Profil, Guru, Program, Visi Misi, Struktur"
+    },
+    {
+      "id": "static-1eskglc",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-1/div-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · 2. MTs Al-Husainy Maryam",
+      "text": "2. MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-13i4qv9",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-1/div-1/span-1/text-0",
+      "page": "Header",
+      "label": "span · Profil, Guru, Kurikulum, Ekskul, Prestasi, Struktur",
+      "text": "Profil, Guru, Kurikulum, Ekskul, Prestasi, Struktur"
+    },
+    {
+      "id": "static-1ar5pr9",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-2/div-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · 3. PAUD Ar-Rahman Melase",
+      "text": "3. PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1a79dsw",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-2/div-1/span-1/text-0",
+      "page": "Header",
+      "label": "span · Profil, Guru, Program, Kegiatan, Struktur",
+      "text": "Profil, Guru, Program, Kegiatan, Struktur"
+    },
+    {
+      "id": "static-em82l6",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-3/div-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · 4. TPQ Ar-Rahman Melase",
+      "text": "4. TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1hdstu7",
+      "key": "site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-3/div-1/span-1/text-0",
+      "page": "Header",
+      "label": "span · Profil, Guru, Program, Kegiatan, Struktur",
+      "text": "Profil, Guru, Program, Kegiatan, Struktur"
+    },
+    {
+      "id": "static-1ogc02k",
+      "key": "site-header/div-0/div-0/nav-0/button-2/span-0/text-0",
+      "page": "Header",
+      "label": "span · Virtual Tour YAYASAN HUSAINI MARYAM",
+      "text": "Virtual Tour YAYASAN HUSAINI MARYAM"
+    },
+    {
+      "id": "static-171s6kb",
+      "key": "site-header/div-0/div-0/nav-0/button-3/text-0",
+      "page": "Header",
+      "label": "button · Berita & Galeri",
+      "text": "\n            Berita & Galeri\n          "
+    },
+    {
+      "id": "static-fqvj60",
+      "key": "site-header/div-0/div-0/nav-0/button-4/text-0",
+      "page": "Header",
+      "label": "button · Kontak",
+      "text": "\n            Kontak\n          "
+    },
+    {
+      "id": "static-n2tu4s",
+      "key": "site-header/div-0/div-0/div-0/button-0/span-0/text-0",
+      "page": "Header",
+      "label": "span · Daftar PPDB",
+      "text": "Daftar PPDB"
+    },
+    {
+      "id": "static-m3vav3",
+      "key": "site-header/div-0/div-0/div-0/button-1/span-0/text-0",
+      "page": "Header",
+      "label": "span · Login Admin",
+      "text": "Login Admin"
+    },
+    {
+      "id": "static-1j3wdme",
+      "key": "site-header/div-1/button-0/text-1",
+      "page": "Header",
+      "label": "button · Beranda",
+      "text": " Beranda\n      "
+    },
+    {
+      "id": "static-cakz7r",
+      "key": "site-header/div-1/button-1/text-1",
+      "page": "Header",
+      "label": "button · Profil Yayasan",
+      "text": " Profil Yayasan\n      "
+    },
+    {
+      "id": "static-1ge5eil",
+      "key": "site-header/div-1/div-0/div-0/text-0",
+      "page": "Header",
+      "label": "div · Lembaga Pendidikan",
+      "text": "Lembaga Pendidikan"
+    },
+    {
+      "id": "static-kxyy7n",
+      "key": "site-header/div-1/div-0/button-0/text-1",
+      "page": "Header",
+      "label": "button · 1. RA Al-Husainy Maryam",
+      "text": " 1. RA Al-Husainy Maryam\n        "
+    },
+    {
+      "id": "static-kxw2s2",
+      "key": "site-header/div-1/div-0/button-1/text-1",
+      "page": "Header",
+      "label": "button · 2. MTs Al-Husainy Maryam",
+      "text": " 2. MTs Al-Husainy Maryam\n        "
+    },
+    {
+      "id": "static-1dey0ot",
+      "key": "site-header/div-1/div-0/button-2/text-1",
+      "page": "Header",
+      "label": "button · 3. PAUD Ar-Rahman Melase",
+      "text": " 3. PAUD Ar-Rahman Melase\n        "
+    },
+    {
+      "id": "static-yy04r0",
+      "key": "site-header/div-1/div-0/button-3/text-1",
+      "page": "Header",
+      "label": "button · 4. TPQ Ar-Rahman Melase",
+      "text": " 4. TPQ Ar-Rahman Melase\n        "
+    },
+    {
+      "id": "static-s7e7uo",
+      "key": "site-header/div-1/button-2/text-1",
+      "page": "Header",
+      "label": "button · Virtual Tour YAYASAN HUSAINI MARYAM",
+      "text": " Virtual Tour YAYASAN HUSAINI MARYAM\n      "
+    },
+    {
+      "id": "static-1grg41t",
+      "key": "site-header/div-1/button-3/text-1",
+      "page": "Header",
+      "label": "button · Berita & Galeri",
+      "text": " Berita & Galeri\n      "
+    },
+    {
+      "id": "static-l17n6a",
+      "key": "site-header/div-1/button-4/text-1",
+      "page": "Header",
+      "label": "button · Daftar PPDB Online",
+      "text": " Daftar PPDB Online\n      "
+    },
+    {
+      "id": "static-l1ailv",
+      "key": "site-header/div-1/button-5/text-1",
+      "page": "Header",
+      "label": "button · Kontak",
+      "text": " Kontak\n      "
+    },
+    {
+      "id": "static-z1bp58",
+      "key": "site-header/div-1/button-6/text-1",
+      "page": "Header",
+      "label": "button · Login Admin",
+      "text": " Login Admin\n      "
+    },
+    {
+      "id": "static-o1cuqx",
+      "key": "attribute/site-header/div-0/div-0/button-0/div-0/img-0/alt",
+      "page": "Header",
+      "label": "alt · img · Logo Yayasan Husainy Maryam",
+      "text": "Logo Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-iga1tb",
+      "key": "attribute/site-header/div-0/div-0/nav-0/aria-label",
+      "page": "Header",
+      "label": "aria-label · nav · Navigasi Utama",
+      "text": "Navigasi Utama"
+    },
+    {
+      "id": "static-l2zywj",
+      "key": "attribute/site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-0/div-0/img-0/alt",
+      "page": "Header",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-6hi9e0",
+      "key": "attribute/site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-1/div-0/img-0/alt",
+      "page": "Header",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-fclcnh",
+      "key": "attribute/site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-2/div-0/img-0/alt",
+      "page": "Header",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1xp8d02",
+      "key": "attribute/site-header/div-0/div-0/nav-0/div-0/div-0/div-0/button-3/div-0/img-0/alt",
+      "page": "Header",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-3csprz",
+      "key": "attribute/site-header/div-0/div-0/div-0/button-2/aria-label",
+      "page": "Header",
+      "label": "aria-label · button · Buka Menu",
+      "text": "Buka Menu"
+    },
+    {
+      "id": "static-1kl8ib1",
+      "key": "site-footer/div-0/section-0/div-1/p-0/text-0",
+      "page": "Footer",
+      "label": "p · Yayasan Husainy Maryam",
+      "text": "Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-l18hml",
+      "key": "site-footer/div-0/section-0/div-1/h2-0/text-0",
+      "page": "Footer",
+      "label": "h2 · RA, MTs, PAUD & TPQ Ar-Rahman",
+      "text": "RA, MTs, PAUD & TPQ Ar-Rahman"
+    },
+    {
+      "id": "static-8py96w",
+      "key": "site-footer/div-0/section-0/div-1/p-1/text-0",
+      "page": "Footer",
+      "label": "p · Melase • Batulayar • Lombok Barat",
+      "text": "Melase • Batulayar • Lombok Barat"
+    },
+    {
+      "id": "static-1vnoenh",
+      "key": "site-footer/div-0/section-0/nav-0/h3-0/text-0",
+      "page": "Footer",
+      "label": "h3 · Ikuti Kami di Facebook",
+      "text": "Ikuti Kami di Facebook"
+    },
+    {
+      "id": "static-hafbxq",
+      "key": "site-footer/div-0/section-0/nav-0/ul-0/li-0/a-0/span-1/text-0",
+      "page": "Footer",
+      "label": "span · MTs Al-Husainy Maryam",
+      "text": "MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-4ax549",
+      "key": "site-footer/div-0/section-0/nav-0/ul-0/li-1/a-0/span-1/text-0",
+      "page": "Footer",
+      "label": "span · RA Al-Husainy Maryam",
+      "text": "RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-5o13hg",
+      "key": "site-footer/div-0/section-0/nav-0/ul-0/li-2/a-0/span-1/text-0",
+      "page": "Footer",
+      "label": "span · PAUD Ar-Rahman Melase",
+      "text": "PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1tim9yf",
+      "key": "site-footer/div-0/section-0/nav-0/ul-0/li-3/a-0/span-1/text-0",
+      "page": "Footer",
+      "label": "span · TPQ Ar-Rahman Melase",
+      "text": "TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-yxjbny",
+      "key": "site-footer/div-0/nav-0/h2-0/text-1",
+      "page": "Footer",
+      "label": "h2 · Program & Layanan",
+      "text": " Program & Layanan\n      "
+    },
+    {
+      "id": "static-drtcb3",
+      "key": "site-footer/div-0/nav-0/ul-0/li-0/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Program Unggulan RA",
+      "text": "› Program Unggulan RA"
+    },
+    {
+      "id": "static-11qtkoo",
+      "key": "site-footer/div-0/nav-0/ul-0/li-1/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Daftar Guru RA",
+      "text": "› Daftar Guru RA"
+    },
+    {
+      "id": "static-vhene1",
+      "key": "site-footer/div-0/nav-0/ul-0/li-2/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Daftar Guru MTs",
+      "text": "› Daftar Guru MTs"
+    },
+    {
+      "id": "static-u0aw1u",
+      "key": "site-footer/div-0/nav-0/ul-0/li-3/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Kurikulum MTs",
+      "text": "› Kurikulum MTs"
+    },
+    {
+      "id": "static-4v2957",
+      "key": "site-footer/div-0/nav-0/ul-0/li-4/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Ekstrakurikuler MTs",
+      "text": "› Ekstrakurikuler MTs"
+    },
+    {
+      "id": "static-735ekk",
+      "key": "site-footer/div-0/nav-0/ul-0/li-5/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Program PAUD Ar-Rahman",
+      "text": "› Program PAUD Ar-Rahman"
+    },
+    {
+      "id": "static-1joic5x",
+      "key": "site-footer/div-0/nav-0/ul-0/li-6/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Daftar Guru PAUD Ar-Rahman",
+      "text": "› Daftar Guru PAUD Ar-Rahman"
+    },
+    {
+      "id": "static-12g3gf2",
+      "key": "site-footer/div-0/nav-0/ul-0/li-7/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Struktur Pengurus PAUD Ar-Rahman",
+      "text": "› Struktur Pengurus PAUD Ar-Rahman"
+    },
+    {
+      "id": "static-1e3lc4n",
+      "key": "site-footer/div-0/nav-0/ul-0/li-8/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Program TPQ Ar-Rahman",
+      "text": "› Program TPQ Ar-Rahman"
+    },
+    {
+      "id": "static-16p3lhs",
+      "key": "site-footer/div-0/nav-0/ul-0/li-9/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Daftar Guru TPQ Ar-Rahman",
+      "text": "› Daftar Guru TPQ Ar-Rahman"
+    },
+    {
+      "id": "static-g8z8z6",
+      "key": "site-footer/div-0/nav-0/ul-0/li-10/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Struktur Pengurus TPQ Ar-Rahman",
+      "text": "› Struktur Pengurus TPQ Ar-Rahman"
+    },
+    {
+      "id": "static-ctosbd",
+      "key": "site-footer/div-0/nav-0/ul-0/li-11/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Pendaftaran PPDB",
+      "text": "› Pendaftaran PPDB"
+    },
+    {
+      "id": "static-ek02nc",
+      "key": "site-footer/div-0/nav-0/ul-0/li-12/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Virtual Tour YAYASAN HUSAINI MARYAM",
+      "text": "› Virtual Tour YAYASAN HUSAINI MARYAM"
+    },
+    {
+      "id": "static-v7ntof",
+      "key": "site-footer/div-0/nav-0/ul-0/li-13/button-0/text-0",
+      "page": "Footer",
+      "label": "button · › Prestasi Siswa & Madrasah",
+      "text": "› Prestasi Siswa & Madrasah"
+    },
+    {
+      "id": "static-1e7salz",
+      "key": "site-footer/div-0/section-1/h2-0/text-1",
+      "page": "Footer",
+      "label": "h2 · Hubungi Madrasah",
+      "text": " Hubungi Madrasah\n      "
+    },
+    {
+      "id": "static-1sd5kq2",
+      "key": "site-footer/div-1/div-0/p-0/text-0",
+      "page": "Footer",
+      "label": "p · © 2026 Yayasan Husainy Maryam — RA, MTs, PAUD & TPQ Ar-Rahman.",
+      "text": "© 2026 Yayasan Husainy Maryam — RA, MTs, PAUD & TPQ Ar-Rahman."
+    },
+    {
+      "id": "static-141wpw4",
+      "key": "attribute/site-footer/div-0/section-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · section · Tentang Yayasan",
+      "text": "Tentang Yayasan"
+    },
+    {
+      "id": "static-1e7so5s",
+      "key": "attribute/site-footer/div-0/section-0/div-0/div-0/img-0/alt",
+      "page": "Footer",
+      "label": "alt · img · Logo Yayasan Husainy Maryam",
+      "text": "Logo Yayasan Husainy Maryam"
+    },
+    {
+      "id": "static-108ypur",
+      "key": "attribute/site-footer/div-0/section-0/div-0/div-1/img-0/alt",
+      "page": "Footer",
+      "label": "alt · img · Logo RA Al-Husainy Maryam",
+      "text": "Logo RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1hna0wm",
+      "key": "attribute/site-footer/div-0/section-0/div-0/div-2/img-0/alt",
+      "page": "Footer",
+      "label": "alt · img · Logo MTs Al-Husainy Maryam",
+      "text": "Logo MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1vlmj8h",
+      "key": "attribute/site-footer/div-0/section-0/div-0/div-3/img-0/alt",
+      "page": "Footer",
+      "label": "alt · img · Logo PAUD Ar-Rahman Melase",
+      "text": "Logo PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-7mc5ck",
+      "key": "attribute/site-footer/div-0/section-0/div-0/div-4/img-0/alt",
+      "page": "Footer",
+      "label": "alt · img · Logo TPQ Ar-Rahman Melase",
+      "text": "Logo TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-15yii0x",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · nav · Akun Facebook lembaga",
+      "text": "Akun Facebook lembaga"
+    },
+    {
+      "id": "static-atv9a2",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-0/a-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · a · Buka akun Facebook MTs Al-Husainy Maryam",
+      "text": "Buka akun Facebook MTs Al-Husainy Maryam"
+    },
+    {
+      "id": "static-gjjj5",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-0/a-0/href",
+      "page": "Footer",
+      "label": "href · a · https://www.facebook.com/profile.php?id=100083900943279",
+      "text": "https://www.facebook.com/profile.php?id=100083900943279"
+    },
+    {
+      "id": "static-54v16b",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-1/a-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · a · Buka akun Facebook RA Al-Husainy Maryam",
+      "text": "Buka akun Facebook RA Al-Husainy Maryam"
+    },
+    {
+      "id": "static-1asicg4",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-1/a-0/href",
+      "page": "Footer",
+      "label": "href · a · https://www.facebook.com/profile.php?id=100095522312066",
+      "text": "https://www.facebook.com/profile.php?id=100095522312066"
+    },
+    {
+      "id": "static-xweyo0",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-2/a-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · a · Buka akun Facebook PAUD Ar-Rahman Melase",
+      "text": "Buka akun Facebook PAUD Ar-Rahman Melase"
+    },
+    {
+      "id": "static-1ttyvmf",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-2/a-0/href",
+      "page": "Footer",
+      "label": "href · a · https://www.facebook.com/paud.arrahman.3",
+      "text": "https://www.facebook.com/paud.arrahman.3"
+    },
+    {
+      "id": "static-ddvrap",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-3/a-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · a · Buka akun Facebook TPQ Ar-Rahman Melase",
+      "text": "Buka akun Facebook TPQ Ar-Rahman Melase"
+    },
+    {
+      "id": "static-vccxbu",
+      "key": "attribute/site-footer/div-0/section-0/nav-0/ul-0/li-3/a-0/href",
+      "page": "Footer",
+      "label": "href · a · https://www.facebook.com/tpq.melaseini",
+      "text": "https://www.facebook.com/tpq.melaseini"
+    },
+    {
+      "id": "static-183tp6q",
+      "key": "attribute/site-footer/div-0/nav-0/aria-label",
+      "page": "Footer",
+      "label": "aria-label · nav · Program dan layanan",
+      "text": "Program dan layanan"
+    },
+    {
+      "id": "static-1xoft0x",
+      "key": "attribute/site-footer/div-0/section-1/aria-label",
+      "page": "Footer",
+      "label": "aria-label · section · Hubungi madrasah",
+      "text": "Hubungi madrasah"
+    },
+    {
+      "id": "static-7cetf8",
+      "key": "attribute/site-footer/div-0/section-1/ul-0/li-1/a-0/href",
+      "page": "Footer",
+      "label": "href · a · https://wa.me/6283112282090",
+      "text": "https://wa.me/6283112282090"
+    },
+    {
+      "id": "static-35jc1z",
+      "key": "attribute/site-footer/div-0/section-1/ul-0/li-2/a-0/href",
+      "page": "Footer",
+      "label": "href · a · mailto:info@husainymaryam.sch.id",
+      "text": "mailto:info@husainymaryam.sch.id"
+    }
+  ],
+  "organization": {
+    "yayasan": [
+      {
+        "photo": "./uploads/65fd1164ec8b12ab378c3d76924b88f8.jpg",
+        "id": "yayasan-1",
+        "role": "Pembina Yayasan",
+        "name": "TGH. Husainy Maryam",
+        "description": "Dewan Pembina"
+      },
+      {
+        "photo": "",
+        "id": "yayasan-2",
+        "role": "Ketua Yayasan",
+        "name": "Ust. Ahmad Fauzi, S.Pd.I",
+        "description": "Ketua Umum Yayasan"
+      },
+      {
+        "photo": "",
+        "id": "yayasan-3",
+        "role": "Sekretaris",
+        "name": "Muhammad Rizal, S.Pd",
+        "description": "Administrasi & Tata Usaha"
+      },
+      {
+        "photo": "",
+        "id": "yayasan-4",
+        "role": "Bendahara",
+        "name": "Hj. Siti Aminah, S.E",
+        "description": "Keuangan & Sarpras"
+      },
+      {
+        "photo": "",
+        "id": "3ba3b3e6-e701-4b10-95de-7185f2bb5bf8",
+        "role": "wali kls ",
+        "name": "blabal",
+        "description": ""
+      },
+      {
+        "photo": "",
+        "id": "1356329a-5889-4c02-bfcc-22840690d7e7",
+        "role": "wali kls2",
+        "name": "alek",
+        "description": ""
+      }
+    ],
+    "ra": [
+      {
+        "photo": "",
+        "id": "9057ef44-cf74-4500-8c6d-9e59c0167783",
+        "role": "Bendahara",
+        "name": "FAZIA HIDAYATI",
+        "description": ""
+      },
+      {
+        "photo": "",
+        "id": "28fa4418-2ce5-49a6-bea2-c59725142bc9",
+        "role": "Tata Usaha",
+        "name": "KARMILA SARI",
+        "description": ""
+      },
+      {
+        "photo": "",
+        "id": "33a4d15b-75a5-435d-affa-01eac50a2bbb",
+        "role": "Kepala Madrasah",
+        "name": "SUHAILI ,S. Pd",
+        "description": ""
+      }
+    ],
+    "mts": [
+      {
+        "photo": "",
+        "id": "497ec7d6-1c54-4b03-965a-7828fcb5f17a",
+        "role": "Kepala Madrasah",
+        "name": "KASMIATI",
+        "description": "ooooooooooo"
+      }
+    ],
+    "paud": [
+      {
+        "photo": "./uploads/3ca6e4642660e1f3a3a7e19df3dc024f.jpg",
+        "id": "paud-org-1",
+        "role": "Kepala PAUD",
+        "name": "INDRA",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/71bb475f86e45cf25f35a8b4a88a3047.jpg",
+        "id": "paud-org-2",
+        "role": "Bendahara PAUD",
+        "name": "DANIL",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/7d7c695f01a0162a0ace44d4056a0c56.jpg",
+        "id": "paud-org-3",
+        "role": "Sekretaris PAUD",
+        "name": "ZUHDI",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/dc8f88e51b522220d3e9b4746fbba350.jpg",
+        "id": "paud-org-4",
+        "role": "Guru PAUD",
+        "name": "KIS",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/18cf574f0d3a7095adc36bd3b16e56cf.jpg",
+        "id": "paud-org-5",
+        "role": "Guru PAUD",
+        "name": "AZWA",
+        "description": ""
+      }
+    ],
+    "tpq": [
+      {
+        "photo": "./uploads/91b3f9da1fe4739dcd2eca6523468081.jpg",
+        "id": "tpq-org-1",
+        "role": "Ketua Yayasan",
+        "name": "indra",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/be90eb013051ce96db47415f19e59562.jpg",
+        "id": "tpq-org-2",
+        "role": "Kepala TPQ",
+        "name": "zuhdi",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/fc674c8741ac37ff86b42627f8605eba.jpg",
+        "id": "tpq-org-3",
+        "role": "Komite TPQ",
+        "name": "danil",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/890c573e11856870e49c0da2aebf22a8.jpg",
+        "id": "tpq-org-4",
+        "role": "KTU / Operator",
+        "name": "rian",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/4b11ac80633ecff2a96423933b9da7ba.jpg",
+        "id": "tpq-org-5",
+        "role": "Koordinator Kurikulum TPQ",
+        "name": "padli",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/db7e7554470faf8fbe7be731c39a8237.jpg",
+        "id": "tpq-org-6",
+        "role": "Pembina Santri",
+        "name": "pera",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/cbe86a86aa10a807c9352ad351a2fb4c.jpg",
+        "id": "tpq-org-7",
+        "role": "Koordinator Sarana Prasarana",
+        "name": "bendahara",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/efeb4daec5a1b8581983df4f938aede4.jpg",
+        "id": "tpq-org-8",
+        "role": "Koordinator Humas",
+        "name": "kisah",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/a6d0f79fb86eaa40313f95c0f79b215b.jpg",
+        "id": "tpq-org-9",
+        "role": "Pengajar TPQ",
+        "name": "dina",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/8b490f89ee61a158c94acb5d6e73f938.jpg",
+        "id": "tpq-org-10",
+        "role": "Pengajar TPQ",
+        "name": "linda",
+        "description": ""
+      },
+      {
+        "photo": "./uploads/fc080cae1815a0a62bae944db6b6c261.jpg",
+        "id": "tpq-org-11",
+        "role": "Pengajar TPQ",
+        "name": "inak kake pia",
+        "description": ""
+      }
+    ]
+  },
+  "virtualTour": {
+    "scenes": [
+      {
+        "id": "vt-1",
+        "name": "1. Gerbang Utama & Halaman Yayasan",
+        "category": "Yayasan",
+        "subtitle": "GERBANG UTAMA YAYASAN HUSAINY MARYAM",
+        "bannerText": "GERBANG UTAMA YAYASAN HUSAINY MARYAM",
+        "image": "./uploads/152148cb93d0f38b2d266017ba78511f.jpg",
+        "video": "./uploads/c4dfa86a94a654ce0a56e969c2e50391.mp4",
+        "skyTop": "#0284c7",
+        "skyBottom": "#bae6fd",
+        "groundColor": "#334155",
+        "accentColor": "#065f46",
+        "wallColor": "#f8fafc",
+        "hotspots": "[]"
+      },
+      {
+        "id": "5b47dab9-025f-4349-8680-082ea34293e9",
+        "name": "halaman",
+        "category": "yayasan",
+        "subtitle": "halaman uatama bermain",
+        "bannerText": "halaman",
+        "image": "./uploads/0839e748febcab883c936fb5fde1bb7a.jpg",
+        "video": "./uploads/ae00a54c40d4c59a3427a20f0956dfdd.mp4",
+        "skyTop": "#0284c7",
+        "skyBottom": "#bae6fd",
+        "groundColor": "#334155",
+        "accentColor": "#065f46",
+        "wallColor": "#f8fafc",
+        "hotspots": "[]"
+      }
+    ]
+  },
+  "site": {
+    "homeTitle": "Tumbuh Berilmu, Berakhlak, dan Cinta Al-Qur'an",
+    "homeDescription": "Kenali RA dan MTs Al-Husainy Maryam serta PAUD dan TPQ Ar-Rahman Melase, lingkungan belajar Islami untuk mendampingi tumbuh kembang anak.",
+    "homeBackgroundImage": "./uploads/870305c651c775ca9fe7c98bdb8b59cb.jpg",
+    "browserTitle": "Yayasan Husainy Maryam — RA, MTs, PAUD & TPQ Ar-Rahman",
+    "siteDescription": "Informasi Yayasan Husainy Maryam, RA dan MTs Al-Husainy Maryam serta PAUD dan TPQ Ar-Rahman Melase di Batulayar.",
+    "mtsHeroTitle": "Membentuk Generasi Qur'ani, Cerdas & Berprestasi",
+    "mtsHeroDescription": "Perpaduan kurikulum nasional Kementerian Agama, program Tahfidzul Qur'an harian, serta pembinaan ekstrakurikuler di Melase, Batulayar.",
+    "mtsHeroImage": "./uploads/45688420b0ffde4e1f7eaf4952ebee1f.jpg",
+    "raHeroTitle": "Taman Pendidikan Anak Usia Dini Islami, Ramah & Ceria",
+    "raHeroDescription": "Menanamkan kecintaan kepada Allah, Rasul, dan Al-Qur'an sejak usia dini melalui metode bermain sambil belajar yang menyenangkan.",
+    "raHeroImage": "./uploads/a3e6257a8e9f28200b05a298ccbf891f.jpg",
+    "paudHeroTitle": "Belajar Ceria, Tumbuh Mandiri, Berakhlak Mulia",
+    "paudHeroDescription": "Mendampingi tumbuh kembang anak melalui kegiatan bermain yang aman, aktif, menyenangkan, dan bernilai Islami.",
+    "paudHeroImage": "./images/ra-hero.jpg",
+    "tpqHeroTitle": "Mencintai Al-Qur'an, Membiasakan Akhlak Mulia",
+    "tpqHeroDescription": "Belajar membaca Al-Qur'an secara bertahap, menghafal doa dan surat pendek, serta membiasakan ibadah dan adab sehari-hari.",
+    "tpqHeroImage": "./images/mts-hero.jpg",
+    "statsAccreditation": "B+",
+    "statsStudents": "350+",
+    "statsStaff": "32",
+    "statsExtracurricular": "12+",
+    "statsInstitutions": "4",
+    "raSummary": "Pendidikan anak usia dini Islami dengan pembiasaan hafalan surat pendek, doa harian, akhlak mulia, dan pembelajaran ceria.",
+    "mtsSummary": "Madrasah Tsanawiyah yang memadukan kurikulum nasional Kementerian Agama, program tahfidz Al-Qur'an, dan pembinaan prestasi siswa.",
+    "admissionPageTitle": "Pendaftaran Peserta Didik Baru (PPDB)",
+    "admissionTitle": "Penerimaan Peserta Didik Baru RA, MTs, PAUD & TPQ Tahun Ajaran 2027/2028",
+    "admissionDescription": "Silakan pilih lembaga yang sesuai untuk memperoleh informasi pendaftaran: RA atau MTs Al-Husainy Maryam, serta PAUD atau TPQ Ar-Rahman Melase.",
+    "logoFoundation": "./images/logo-husama.jpeg",
+    "logoRa": "./images/logo-ra.png",
+    "logoMts": "./images/logo-mts.jpg",
+    "logoPaud": "./images/logo-paud-ar-rahman.jpeg",
+    "logoTpq": "./images/logo-tpq-ar-rahman.jpeg",
+    "profileAbout": "Yayasan Husainy Maryam adalah lembaga pendidikan dan dakwah Islam yang berlokasi di Dusun Melase, Kecamatan Batulayar, Kabupaten Lombok Barat. Yayasan menaungi RA dan MTs Al-Husainy Maryam serta PAUD dan TPQ Ar-Rahman Melase.",
+    "profileVision": "Mewujudkan generasi Islami yang berakhlakul karimah, cerdas, mandiri, dan cinta Al-Qur'an.",
+    "profileMission": "Menyelenggarakan pendidikan RA dan MTs yang berkualitas, ramah anak, dan berlandaskan nilai Ahlussunnah wal Jama'ah.",
+    "raProfile": "RA Al-Husainy Maryam merupakan satuan pendidikan anak usia dini di bawah naungan Yayasan Husainy Maryam Melase, Batulayar, Lombok Barat. Kami menyelenggarakan pendidikan Kelompok A (usia 4–5 tahun) dan Kelompok B (usia 5–6 tahun) yang berfokus pada pembentukan karakter Islami, kecintaan terhadap Al-Qur'an, serta kesiapan belajar anak sejak dini dengan metode bermain sambil belajar.",
+    "paudProfile": "PAUD Ar-Rahman Melase menaungi layanan pendidikan anak usia dini dengan perhatian pada tumbuh kembang, kesehatan, kecerdasan, keceriaan, dan pembiasaan akhlak Islami.",
+    "tpqProfile": "TPQ Ar-Rahman Melase mendampingi anak-anak mengenal Al-Qur'an, membangun kebiasaan belajar agama, dan menumbuhkan akhlak Islami.",
+    "raVision": "TERCIPTANYA PRIBADI YANG BERTAQWA, TERAMPIL. BERPRESTASI, DAN PEDULI LINGKUNGAN (TERPADU)",
+    "raMission1": "Menerapkan nilai-nilai Islam dan berakhlak mulia",
+    "raMission2": "Membentuk peserta didik yang terampil\n",
+    "raMission3": "Mencetak peserta didik yang breprestasi dalam akademi maupun non akademi",
+    "mtsProfile": "MTs Al-Husainy Maryam adalah lembaga pendidikan tingkat menengah pertama yang memadukan ilmu pengetahuan umum dan ilmu agama Islam secara seimbang. Berlokasi di Melase, Batulayar, Lombok Barat, madrasah ini membina peserta didik dalam tahfidzul Qur'an, pembiasaan ibadah berjamaah, literasi sains dan teknologi, serta pembentukan karakter disiplin.",
+    "mtsVision": "Terbentuknya insan yang bertaqwa,berilmu,beraklakul karimah, dan bermutu",
+    "mtsMission1": "Menanamkan nilai - nilai keimanan dan ketaqwaan kepada Allah SWT.",
+    "mtsMission2": "Mmenyelegrarakan proses pembelajaran yang aktif, kreatif, dan menyenangkan ",
+    "mtsMission3": "Menumbuhkan Akhklak yang mulia ( Berahklakul Karimah )",
+    "paudVision": "BERIMAN,BERAHKLAQUL KARIMAH,MANDIRI,TRAMPIL DAN BERPERESTASI",
+    "paudMission1": "Menumbuhkembangkan sikap berbakti dan taat kepada tuhan yang maha esa ",
+    "paudMission2": "Mengembangkan wawasan IPTEK yang religius",
+    "paudMission3": "Menanamkan semangat nasionalisme dan partiotisme",
+    "tpqVision": "Terbentuknya generasi yang mencintai Al-Qur'an, berakhlak Islami, dan terbiasa beribadah.",
+    "tpqMission1": "Membimbing peserta didik mengenal huruf hijaiyah dan belajar membaca Al-Qur'an secara bertahap.",
+    "tpqMission2": "Membiasakan hafalan surat pendek, doa harian, dan praktik ibadah dasar.",
+    "tpqMission3": "Menumbuhkan adab belajar, akhlak terpuji, dan kecintaan untuk mempelajari Al-Qur'an.",
+    "contactAddress": "Dusun Melase, Desa Batulayar, Kecamatan Batulayar, Kabupaten Lombok Barat, Nusa Tenggara Barat (NTB).",
+    "contactWhatsapp": "0831-1228-2090",
+    "contactEmail": "info@husainymaryam.sch.id",
+    "virtualTitle": "Jelajahi Virtual YAYASAN HUSAINI MARYAM",
+    "virtualSubtitle": "Geser layar untuk melihat sekeliling 360° • Klik titik hotspot untuk info & pindah ruangan",
+    "contentLoadError": "Konten belum dapat dimuat. Pastikan server Node.js berjalan.",
+    "newsEmptyPrefix": "Belum ada berita atau galeri untuk kategori",
+    "newsDetailButton": "Lihat Detail",
+    "modalCloseButton": "Tutup",
+    "newsFilterAll": "Menampilkan semua",
+    "newsFilterCategory": "Filter",
+    "ppdbRedirectTitle": "Mengarahkan ke WhatsApp Panitia PPDB",
+    "ppdbRedirectDescription": "Data pendaftaran telah disiapkan dan diarahkan ke WhatsApp.",
+    "ppdbOpenWhatsapp": "Buka WhatsApp",
+    "ppdbClose": "Tutup",
+    "ppdbWhatsappGreeting": "Assalamu'alaikum Wr. Wb. Panitia PPDB Yayasan Husainy Maryam,",
+    "ppdbWhatsappIntro": "Saya ingin mendaftarkan calon peserta didik baru dengan data berikut:",
+    "ppdbWhatsappClosing": "Mohon informasi tahapan selanjutnya. Terima kasih.",
+    "virtualLocationPrefix": "Lokasi",
+    "virtualLocationSeparator": "•",
+    "virtualDefaultSubtitle": "Geser layar untuk melihat sekeliling • Klik titik hotspot untuk informasi",
+    "virtualPause": "Jeda",
+    "virtualPlay": "Putar",
+    "studentFoundationLabel": "Peserta Didik",
+    "studentFoundationName": "SISWA - SISWI",
+    "studentRaLabel": "Peserta Didik RA",
+    "studentRaName": "ANAK DIDIK",
+    "studentPaudLabel": "Peserta Didik PAUD",
+    "studentPaudName": "ANAK DIDIK",
+    "studentTpqLabel": "Santri TPQ",
+    "studentTpqName": "SANTRI",
+    "studentMtsLabel": "Peserta Didik",
+    "studentMtsName": "SISWA - SISWI",
+    "wakaTitle": "Wakil Kepala Urusan"
+  }
+}
